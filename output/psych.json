@@ -1,5 +1,5 @@
 {
-  "update": "2026-11-30",
+  "update": "2026-12-01",
   "content": [
     {
       "journal_full": "Behavior Research Methods",
@@ -14,6 +14,75 @@
           "created": "2026-11-25"
         },
         {
+          "title": "When can inferential confidence be trusted? Identifiability and observational equivalence in latent-procedure models",
+          "authors": "Irene Gianeselli",
+          "url": "https://doi.org/10.3758/s13428-026-03237-0",
+          "doi": "https://doi.org/10.3758/s13428-026-03237-0",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "Age of acquisition for English multi-word expressions (MWEs): Estimates from a large language model fine-tuned by crowdsourced human ratings",
+          "authors": "Clarence Green, Marc Brysbaert, Minghua Wu, Anthony Pak-Hin Kong",
+          "abstract": "Age of acquisition (AoA) is a widely used variable that estimates when a lexical item is first understood. Existing English AoA norms have been highly influential in psycholinguistics, education, language acquisition, speech-language pathology, and natural language processing, but have focused primarily on single words. Little information is availed for multi-word expressions (MWEs), despite their central role in language use, vocabulary acquisition, representation, and processing. The current study contributes AoA estimates for 80,586 English MWEs using a large language model, GPT-4.1-mini, fine-tuned on newly collected crowdsourced human ratings. Ratings were obtained from 96 US-based native English speakers via Prolific, yielding 47,163 ratings for ~ 3,999 MWEs. After reliability screening, 3,667 best linear unbiased predictor (BLUP)-adjusted means were used for large language model (LLM) fine-tuning and validation. Fine-tuning substantially improved alignment with hold-out human ratings. The standard GPT-4.1-mini output correlated with human estimates at r = .67, whereas the model fine-tuned on 3,000 items reached r = .85. A final model trained on all reliable crowdsourced estimates comprised estimated AoAs for the full MWE list. Results showed relationships with existing psycholinguistic variables aligned with those for single-word AoAs, including that previously acquired MWEs tended to be more familiar, useful, and frequent. The estimates exhibited predictive validity against test-based student vocabulary data and explained additional variance beyond frequency, utility, and familiarity. These findings indicate that fine-tuned LLMs can provide useful large-scale AoA estimates for MWEs when grounded in human ratings. The new resource is available via OSF ( https://tinyurl.com/3e828fj8 ), and an interactive webpage has been developed for users: https://cgg-projects.github.io/MWEs/ .",
+          "url": "https://doi.org/10.3758/s13428-026-03257-w",
+          "doi": "https://doi.org/10.3758/s13428-026-03257-w",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "A practical tutorial for implementing fMRI experiments with jsPsych",
+          "authors": "Xiong Hu, Yen-Wen Chen, Josué García-Arch, Gabriela Rosenblau, Christoph W. Korn",
+          "abstract": "jsPsych is widely used for online behavioral experiments but also supports offline laboratory use, opening possibilities for neurophysiological research. However, the practical value of these applications has received far less attention. This tutorial uses functional magnetic resonance imaging (fMRI) to show how existing jsPsych-based experiments can be adapted for scanner-based use. We review the current landscape of behavioral experiment software and highlight an overlooked methodological application of jsPsych in fMRI research. Because supported browsers are often already installed, jsPsych typically requires no additional software installation or separate runtime configuration, limiting setup-related problems. We outline how jsPsych can handle three core technical requirements of fMRI experiments: synchronization with scanner acquisition, response collection through scanner-compatible input devices, and temporal control over stimulus presentation and event logging. On this basis, we provide a step-by-step implementation guide for researchers new to jsPsych and those adapting existing jsPsych experiments for fMRI. Starting with local setup, the guide uses configurable code to demonstrate scanner trigger integration and temporal alignment, button-box responses using native multiple-choice and adapted continuous-slider formats, and structured data saving (code available at https://osf.io/z2xmh/ ). We further discuss practical considerations, including workflow organization, data management, hardware setup, and compatibility testing prior to formal data collection. More broadly, using jsPsych may simplify cross-site deployment and maintain task consistency across research stages, providing a shared basis for multimodal data integration. From an open-science perspective, it may also enhance portability, transparency, and reproducibility.",
+          "url": "https://doi.org/10.3758/s13428-026-03245-0",
+          "doi": "https://doi.org/10.3758/s13428-026-03245-0",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "Retrospective video recall for analyzing cognitive processes in naturalistic explanations",
+          "authors": "Stefan Lazarov, Michael E. Schaffer, Viviane Gladow, Hendrik Buschmeier, Heike M. Buhl, Angela Grimminger",
+          "abstract": "In this paper, we discuss the application of retrospective video recall for the assessment of cognitive processes, such as understanding and mental models, in explanatory interactions. We aim to reflect on the benefits and limitations of video recall compared with another self-report method, the think-aloud method. To do so, we present empirical results from three interdisciplinary research projects that used video recall to qualitatively and quantitatively assess cognitive and behavioral phenomena in everyday explanations. In all three projects, video recall was conducted as a post-hoc procedure following the recording of dyadic face-to-face explanations of board games. The design of the video recall procedure differed across individual projects because they pursued different research objectives, namely the investigation of (1) an interlocutor’s multimodal signals of understanding, (2) changes in assumptions about an interlocutor’s dispositional and situational knowledge, and (3) the fine-grained assessment of an interlocutor’s developing understanding of domain knowledge aspects, analyzed separately for mechanistic and functional explanatory stances. By discussing the benefits and the limitations of each procedure, this article reflects critically on video recall as a versatile research method for analyzing multimodal behavior and cognitive processing in human interactions.",
+          "url": "https://doi.org/10.3758/s13428-026-03244-1",
+          "doi": "https://doi.org/10.3758/s13428-026-03244-1",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "Non-invasive measurements of visual sensitivity using eye tracking and visual evoked potentials in young alert macaques",
+          "authors": "Shu Wang, Yuanyang Huang, Jiahao Tu, Xiaochun Wang, Rui Liu, Shahab Zarei, Hong Liu, Ian M. Andolina",
+          "url": "https://doi.org/10.3758/s13428-026-03240-5",
+          "doi": "https://doi.org/10.3758/s13428-026-03240-5",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "EyeSort: an EEGLAB-integrated toolbox for behaviorally informed event marking in EEG-EM co-registered reading data",
+          "authors": "Brandon Snyder, Sara Milligan, Elizabeth R. Schotter",
+          "abstract": "Co-registration of electroencephalography (EEG) and eye tracking offers unique insights into cognitive processes during natural reading. However, identifying which eye fixation a neural response should be time-locked to is a critical decision point because neural responses (i.e., fixation-related brain potentials; FRPs) likely differ depending on the nature of the eye movements that follow and/or precede them. Therefore, the inferential strength of analyses of FRPs during natural reading depends on whether critical fixation events are contextualized within their surrounding eye movement sequences (e.g., regressions, refixations, and skipping). To this end, we developed the EyeSort toolbox, an open-source MATLAB-based plugin that integrates with the EEGLAB toolbox to facilitate the “sorting”(i.e., categorization and insertion of event markers) of specific fixations to facilitate analyses of co-registration data from sentence reading studies (in its current implementation, specifically those employing single-line presentations and fixed-width fonts). EyeSort allows for post hoc labeling of fixation events in synchronized datasets using eye-tracker-recorded fixation markers, experimentally relevant regions of interest, and user-defined behavioral criteria and supports both graphical user interface (GUI)-based and scripted batch processing. The resulting annotation of eye movement events in EEG data structures allows for a range of downstream analysis approaches (e.g., traditional event-related potential [ERP] averaging, deconvolution modeling, time–frequency analysis). EyeSort’s overall purpose is to provide a user-friendly, transparent, and reproducible method for selecting, labeling, and contextualizing neural responses within complex sequences of oculomotor behaviors in co-registration studies of natural sentence reading.",
+          "url": "https://doi.org/10.3758/s13428-026-03242-3",
+          "doi": "https://doi.org/10.3758/s13428-026-03242-3",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "Tracking attention using RIFT with a consumer-monitor setup",
+          "authors": "Kabir Arora, Ü. Gülce Çelik, Lasse Dietz, J. Leon Kenemans, Stefan Van der Stigchel, Surya Gayet, Samson Chota",
+          "url": "https://doi.org/10.3758/s13428-026-03248-x",
+          "doi": "https://doi.org/10.3758/s13428-026-03248-x",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "Empirical dynamic modeling for forecasting psychological time series",
+          "authors": "Dong-Yu Yang, Inder Singh Chaudhary, Chih-hao Hsieh, Tsung-Ren Huang",
+          "abstract": "Empirical dynamic modeling (EDM) is a data-driven forecasting approach for analyzing nonlinear and state-dependent dynamics in time-series data. This study evaluated EDM as a practical forecasting method for intensive longitudinal psychological time series, focusing on emotional dynamics. Using intensive longitudinal data from 101 participants reporting three emotional states (Happy, Angry, and Sad) across approximately 90 observations, we compared EDM with three commonly used approaches in behavioral research: the multivariate Ornstein–Uhlenbeck (OU) process, vector autoregression (VAR), and a lightweight transformer-based neural model. The forecasting performance was assessed using out-of-sample prediction errors. EDM achieved consistently lower prediction errors than linear models across all emotions and showed clear advantages over the neural model for Angry and Sad emotions, while performing comparably to the neural model for Happy. These results suggest that EDM is particularly effective for short, noisy emotional time series that may violate linear and stationary modeling assumptions. To benchmark model behavior under controlled conditions, we conducted a simulation study using a nonlinear dynamical system with a slowly drifting parameter. The simulation results were consistent with the empirical findings that EDM performed at least as well as the other models. Beyond predictive accuracy, EDM is also interpretable, showing how each person’s emotional states change over time. Overall, these results support EDM as a practical forecasting method for psychological time series.",
+          "url": "https://doi.org/10.3758/s13428-026-03236-1",
+          "doi": "https://doi.org/10.3758/s13428-026-03236-1",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
           "title": "Dyslexia Eye Tracking COrpus (DECO): First- and second-language book reading in adults with dyslexia",
           "authors": "Sam Boeve, Lore François, Ella Salgado Figueroa, Esperanza Badaya, Louisa Bogaerts, Nicolas Dirix",
           "abstract": "Openly available eye-tracking corpora have been indispensable for the progress in psycholinguistic theories of reading. Past corpus work extensively covered typical reading in a range of languages, but left reading difficulties relatively under-documented. In this article, we present a novel corpus, the Dyslexia Eye Tracking COrpus (DECO). It includes eye-tracking data collected from 20 Dutch–English bilingual adults in higher education with a diagnosis of developmental dyslexia. They read an entire novel (almost 60,000 words), with one half presented in their first language (Dutch) and the other half in their second language (English). After each chapter the participants answered multiple reading comprehension questions. Additionally, all participants completed several measures of linguistic abilities, including vocabulary, spelling, a 1-min reading test, and a language questionnaire. This corpus is the largest of its kind and is a direct extension of the existing Ghent Eye-Tracking Corpus (GECO) of typical reading. In combination with GECO, it provides researchers with a unique resource for studying naturalistic reading in dyslexia and its intersection with bilingualism. All data and materials are available on GitHub: https://github.com/SamBoeve/Dyslexia-Eyetracking-COrpus-DECO .",
@@ -21,6 +90,14 @@
           "doi": "https://doi.org/10.3758/s13428-026-03232-5",
           "filter": 0,
           "created": "2026-11-25"
+        },
+        {
+          "title": "iTemplate2: An open-source python toolbox for automatic eye-movement analysis of dynamic facial stimuli",
+          "authors": "Naiqi G. Xiao, Rafael Román-Caballero, Wei Fang, Sara Ripley, Danyang Han, Laurel J. Trainor",
+          "url": "https://doi.org/10.3758/s13428-026-03250-3",
+          "doi": "https://doi.org/10.3758/s13428-026-03250-3",
+          "filter": 0,
+          "created": "2026-11-30"
         },
         {
           "title": "AI-Faces by Illinois: A database of AI-generated faces depicting children",
@@ -48,7 +125,7 @@
       "journal_short": "CHB",
       "articles": [
         {
-          "title": "After AI Checks, Who Consolidates? Responsibility Allocation in Human–GenAI Inquiry",
+          "title": "After AI checks, who consolidates? Responsibility allocation in human–GenAI inquiry",
           "authors": "Chia-Mei Lu, Shu Ching Yang",
           "url": "https://doi.org/10.1016/j.chb.2026.109278",
           "doi": "https://doi.org/10.1016/j.chb.2026.109278",
@@ -56,7 +133,15 @@
           "created": "2026-11-27"
         },
         {
-          "title": "Generative AI as Assistant or Companion? A Dual-Path Model of Health Information-Seeking and AI-Generated Advice Adoption Intentions",
+          "title": "Beyond Human Diversity: AI Team Member’s Role in Shaping Team Performance",
+          "authors": "Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert-Blank",
+          "url": "https://doi.org/10.1016/j.chb.2026.109280",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109280",
+          "filter": 0,
+          "created": "2026-11-30"
+        },
+        {
+          "title": "Generative AI as assistant or companion? A dual-path model of health information-seeking and AI-generated advice adoption intentions",
           "authors": "Joon Soo Lim, Nalae Hong",
           "url": "https://doi.org/10.1016/j.chb.2026.109269",
           "doi": "https://doi.org/10.1016/j.chb.2026.109269",
@@ -123,32 +208,9 @@
       "articles_hidden": []
     },
     {
-      "journal_full": "Journal of Personality and Social Psychology",
-      "journal_short": "JPSP",
-      "articles": [
-        {
-          "title": "The when, who, why, and how of crocodile tears: Manipulative crying is associated with specific situations, traits, motivations, and expressive behaviors.",
-          "authors": "Janis Zickfeld, Monika Wróbel, Paweł Ciesielski",
-          "url": "https://doi.org/10.1037/pspa0000506",
-          "doi": "https://doi.org/10.1037/pspa0000506",
-          "filter": 0,
-          "created": "2026-11-23"
-        }
-      ],
-      "articles_hidden": []
-    },
-    {
       "journal_full": "Multivariate Behavioral Research",
       "journal_short": "MBR",
       "articles": [
-        {
-          "title": "Bayesian Nonparametric Models for Sparse and Flexible MIRT Structures",
-          "authors": "Pasquale Valentini, Sara Fontanella, Lara Fontanella",
-          "url": "https://doi.org/10.1080/00273171.2026.2766871",
-          "doi": "https://doi.org/10.1080/00273171.2026.2766871",
-          "filter": 0,
-          "created": "2026-11-24"
-        },
         {
           "title": "A Unified Framework for Simultaneously Modeling Omitted and Not-Reached Items: Innovations in Handling Missing Data in Large-Scale Educational Assessments",
           "authors": "Jialing Tan, Jiwei Zhang, Guanghui Cheng, Jiang Hu",
@@ -158,28 +220,20 @@
           "created": "2026-11-30"
         },
         {
+          "title": "Bayesian Nonparametric Models for Sparse and Flexible MIRT Structures",
+          "authors": "Pasquale Valentini, Sara Fontanella, Lara Fontanella",
+          "url": "https://doi.org/10.1080/00273171.2026.2766871",
+          "doi": "https://doi.org/10.1080/00273171.2026.2766871",
+          "filter": 0,
+          "created": "2026-11-24"
+        },
+        {
           "title": "It’s About Time: Intensive Longitudinal Modeling with Machine Learning Methods",
           "authors": "Sy-Miin Chow",
           "url": "https://doi.org/10.1080/00273171.2026.2755902",
           "doi": "https://doi.org/10.1080/00273171.2026.2755902",
           "filter": 0,
           "created": "2026-11-30"
-        }
-      ],
-      "articles_hidden": []
-    },
-    {
-      "journal_full": "Organizational Research Methods",
-      "journal_short": "ORM",
-      "articles": [
-        {
-          "title": "Small N, High Stakes: Simulating Adverse Impact With Bayesian Logistic Regression Analysis and Permutation Tests",
-          "authors": "Patrick J. Rolwes, Karyssa A. Courey, Frederick L. Oswald, Michelle P. Martín-Raugh",
-          "abstract": "Organizations frequently evaluate adverse impact with rules of thumb and statistical tests that perform poorly when hiring cohorts are small, raising scientific concerns that have legal and ethical implications. To address these concerns, this study conducts Monte Carlo simulations to evaluate Bayesian logistic regression analysis and permutation tests as two new approaches to conducting adverse impact analysis under small-sample conditions. Simulations were varied across a realistic range of effect sizes, selection rates, and group sample sizes. The performance of each method was evaluated in terms of Type I error rates and statistical power. Results indicated that both Bayesian logistic regression analysis and permutation tests are viable alternatives to traditional methods under small-sample conditions. Bayesian odds-ratio rules with noninformative or weakly informative priors in particular demonstrated higher power than frequentist methods at small sample sizes, although no method reached .80 power on average. Their Type I error rates sometimes exceeded the nominal .05 level but remained well below those of the 4/5ths rule. Implications and advantages of each method are discussed in detail.",
-          "url": "https://doi.org/10.1177/10944281261491767",
-          "doi": "https://doi.org/10.1177/10944281261491767",
-          "filter": 0,
-          "created": "2026-11-23"
         }
       ],
       "articles_hidden": []
@@ -205,6 +259,15 @@
           "doi": "https://doi.org/10.1177/01461672261504853",
           "filter": 0,
           "created": "2026-11-25"
+        },
+        {
+          "title": "Neutrality Is Not Benign: White Respondents’ Neutral Feelings About Interactions With Black Partners Predict Worse Interaction Outcomes",
+          "authors": "Hyun Joon Park, Karen Gasper",
+          "abstract": "Does feeling neutral about engaging in an interracial conversation hinder the interaction? We hypothesized that neutral feelings, not feeling one way or the other, would lead to less favorable views of the interaction, lower ratings of one’s partner, and less willingness for future interactions. These effects could stem from neutrality increasing disengagement and/or feelings of threat. In 3 studies ( N = 819), White respondents completed an online, interracial interaction about race-related issues with an ostensible Black partner. In all studies, controlling for other emotions, feeling more neutral about the interaction was associated with worse interaction outcomes. Mediational analyses revealed that neutrality had this effect because it produced disengagement, rather than threat, during the interaction. In Study 3, learning (vs. performance) goals mitigated the negative association between neutrality and interaction outcomes. Thus, neutral feelings are a unique barrier to effective interracial interactions, and learning goals might help mitigate their negative consequences.",
+          "url": "https://doi.org/10.1177/01461672261497427",
+          "doi": "https://doi.org/10.1177/01461672261497427",
+          "filter": 0,
+          "created": "2026-11-30"
         },
         {
           "title": "Registered Report: Does the Relationship Between Intellectual Humility and Argument Quality Sensitivity Depend on Motivation and Cognitive Capacity?",
@@ -241,21 +304,6 @@
           "doi": "https://doi.org/10.1177/01461672261507117",
           "filter": 0,
           "created": "2026-11-30"
-        }
-      ],
-      "articles_hidden": []
-    },
-    {
-      "journal_full": "Psychological Bulletin",
-      "journal_short": "PsychBull",
-      "articles": [
-        {
-          "title": "Effect of memory retrieval before extinction on the return of fear in humans: A meta-analytic review of human threat-conditioning studies.",
-          "authors": "Giulia Stangier, Christoph Benke, Mina Kheirkhah, Gunnar Lemmer, Stefan G. Hofmann, Christiane A. Melzig",
-          "url": "https://doi.org/10.1037/bul0000537",
-          "doi": "https://doi.org/10.1037/bul0000537",
-          "filter": 0,
-          "created": "2026-11-23"
         }
       ],
       "articles_hidden": []
@@ -299,31 +347,13 @@
       "journal_short": "PsychMusic",
       "articles": [
         {
-          "title": "Music Characteristics and Preferences Among Older Patients Undergoing Hip Fracture Surgery",
-          "authors": "Antonia S. Becker, Emy S. van der Valk Bouman, Thomas L. A. Dirven, Isabel Berger, Johannes Jeekel, Markus Klimek",
-          "abstract": "Listening to music can reduce perioperative complications such as pain, anxiety, stress, sleep disturbances, and delirium. Currently, it is unclear how specific music characteristics influence its effectiveness and how to offer music practically in clinical settings. This study aimed to investigate the music characteristics that older hospitalized patients undergoing hip fracture surgery listened to. It is a sub-study of a multicenter randomized controlled trial on the effect of perioperative music on postoperative delirium. Patients listened to predefined playlists or completely self-selected music. Audio features and genres were extracted via the Spotify ® application programming interface, resulting in 3,195 tracks from 54 patients. Patients predominantly listened to Classical, Rock, and Pop music, with lower danceability, energy, and tempo but higher acousticness and instrumentalness compared to general music. The music matched participants’ self-reported genre preferences in 58.7% of cases. While 37.1% of participants listened to predefined playlists, 62.9% selected their own music. The latter was associated with higher self-reported music importance using binary multilevel regression and consisted of more “uplifting” audio features than the predefined playlists. Overall, preferences varied greatly among individuals. Offering a wide range of music, along with predefined playlists, seems optimal in perioperative care, emphasizing the need for personalized approaches.",
-          "url": "https://doi.org/10.1177/03057356261497258",
-          "doi": "https://doi.org/10.1177/03057356261497258",
+          "title": "The Impact of Emotional Freedom Technique on Music Teacher Candidates’ Music Performance Anxiety",
+          "authors": "Gözde Doğa Uğurluol, Hatice Onuray Eğilmez",
+          "abstract": "This study aimed to examine the effect of Emotional Freedom Technique (EFT) on Music Performance Anxiety (MPA) among music teacher candidates. The research employed a quasi-experimental pre-test–post-test control group design. Participants (experimental group, n = 44/control group, n = 38) were undergraduate students of the Music Education Department at Bursa Uludağ University during the 2023 to 2024 academic year. Four face-to-face group EFT sessions were conducted with the experimental group at 2-week intervals, whereas no intervention was provided to the control group. The MPA scores of both groups were measured before and after the intervention, using the Kenny Music Performance Anxiety Inventory (K-MPAI), which was adapted into Turkish by Özevin Tokinan. Both assessments were conducted immediately before instrument performance exams conducted before a jury, in order to capture naturally occurring performance-related anxiety. Data analysis was performed using the independent-samples t-test, paired-samples t-test, and one-way ANOVA. The results indicated a significant reduction in the MPA scores of students in the experimental group who received EFT training, whereas no significant change was observed in the control group. These findings suggest that EFT may be a useful complementary approach for reducing MPA.",
+          "url": "https://doi.org/10.1177/03057356261497988",
+          "doi": "https://doi.org/10.1177/03057356261497988",
           "filter": 0,
-          "created": "2026-11-23"
-        },
-        {
-          "title": "Perfectionism, Burnout, and Self-Compassion Among Undergraduate Music Majors: A Mediation Analysis",
-          "authors": "D. Gregory Springer, Jessica Nápoles, Mark Montemayor, Brian A. Silvey, Ethan L. Murphy",
-          "abstract": "Collegiate students experience a variety of stressors that affect their mental health. Music majors may be especially susceptible to these stressors because of the competitive nature of music study, students’ heavy course load, and demanding practice expectations. The purpose of this study was to explore the relationships among perfectionism, burnout, and self-compassion with undergraduate music majors. Participants ( N = 482) completed a demographic questionnaire, the Frost Multidimensional Perfectionism Scale–Brief, the Self-Compassion Scale Short Form, and the Maslach Burnout Inventory–General Survey for Students. Participants’ scores indicated higher levels of striving than evaluative concerns on the perfectionism measure. Among the six dimensions of self-compassion, participants scored highest on mindfulness, followed by more moderate levels of common humanity, self-kindness, and self-judgment. Isolation and over-identification scores were in the low range. Regarding constructs related to burnout, participants reported not only high levels of exhaustion and moderate levels of cynicism but also high levels of professional efficacy. The results of a mediation analysis indicated that self-compassion partially mediated the relationship between maladaptive perfectionism (evaluative concerns) and burnout. Implications and suggestions for future research are discussed.",
-          "url": "https://doi.org/10.1177/03057356261502323",
-          "doi": "https://doi.org/10.1177/03057356261502323",
-          "filter": 0,
-          "created": "2026-11-23"
-        },
-        {
-          "title": "Rhythm or Blues: The Effects of Arousing Versus Calming Music on the Sundowning Symptoms of Long-Term Care Patients With Dementia",
-          "authors": "Tonya R. Bergeson, Tara T. Lineweaver, Madison G. Sedlock, Kayleigh Colleary, Bradyn Swanson, Nicole A. Hagen, Marissa J. Ward, Monica G. Williams, Timothy Brimmer",
-          "abstract": "We examined the effects of arousing versus calming music on positive behavioral reactions and sundowning symptoms of adults diagnosed with dementia. Fifty-two patients experienced at least three sessions each of individual music listening to a playlist of calming Top 40 hits from the years they were 15 to 24 years old and individual music listening to a playlist of arousing Top 40 songs from the same years. The two types of playlists were alternated after an initial randomization as to which was first. Patients demonstrated a different pattern of behavioral reactions to the two music types, but sundowning symptoms improved similarly regardless of music type; disengagement, repetitiveness, and confusion decreased significantly at the conclusion of the music-listening sessions. The results indicate that calming and arousing music could be tailored to specific social contexts when particular types of behavioral reactions may be most helpful without sacrificing the benefits music listening offers toward reducing sundowning symptoms.",
-          "url": "https://doi.org/10.1177/03057356261499297",
-          "doi": "https://doi.org/10.1177/03057356261499297",
-          "filter": 0,
-          "created": "2026-11-23"
+          "created": "2026-11-28"
         },
         {
           "title": "Obsessive Melodies: Investigating Earworms in Clinical OCD Patients",
@@ -331,15 +361,6 @@
           "abstract": "Involuntary musical imagery experiences are common in both clinical and healthy populations. The current study aimed to investigate how one of these experiences—earworms, which are similar to the musical obsessions documented in obsessive-compulsive disorder (OCD)—manifests in a sample of patients with clinical OCD. We hypothesized that (1) the clinical OCD group would have more frequent and longer earworm episodes, (2) patients with clinical OCD would evaluate their earworm experiences more negatively compared to a comparison sample, and (3) there would be significant correlations between the different aspects of OCD and earworms, particularly negative attitudes toward earworms. The results showed that the clinical group reported significantly shorter and less frequent earworm episodes, as well as shorter earworm songs, compared to a comparison group. Contrary to our hypothesis, the clinical OCD group evaluated their earworm experiences less negatively, and they also reported significantly less earworm-related movement compared to a subclinical group with no OCD diagnosis. These results suggest that clinical OCD patients do not appear to evaluate earworm episodes as disturbing as healthy control participants. The results are discussed in the context of involuntary thoughts in OCD.",
           "url": "https://doi.org/10.1177/03057356261504683",
           "doi": "https://doi.org/10.1177/03057356261504683",
-          "filter": 0,
-          "created": "2026-11-28"
-        },
-        {
-          "title": "The Impact of Emotional Freedom Technique on Music Teacher Candidates’ Music Performance Anxiety",
-          "authors": "Gözde Doğa Uğurluol, Hatice Onuray Eğilmez",
-          "abstract": "This study aimed to examine the effect of Emotional Freedom Technique (EFT) on Music Performance Anxiety (MPA) among music teacher candidates. The research employed a quasi-experimental pre-test–post-test control group design. Participants (experimental group, n = 44/control group, n = 38) were undergraduate students of the Music Education Department at Bursa Uludağ University during the 2023 to 2024 academic year. Four face-to-face group EFT sessions were conducted with the experimental group at 2-week intervals, whereas no intervention was provided to the control group. The MPA scores of both groups were measured before and after the intervention, using the Kenny Music Performance Anxiety Inventory (K-MPAI), which was adapted into Turkish by Özevin Tokinan. Both assessments were conducted immediately before instrument performance exams conducted before a jury, in order to capture naturally occurring performance-related anxiety. Data analysis was performed using the independent-samples t-test, paired-samples t-test, and one-way ANOVA. The results indicated a significant reduction in the MPA scores of students in the experimental group who received EFT training, whereas no significant change was observed in the control group. These findings suggest that EFT may be a useful complementary approach for reducing MPA.",
-          "url": "https://doi.org/10.1177/03057356261497988",
-          "doi": "https://doi.org/10.1177/03057356261497988",
           "filter": 0,
           "created": "2026-11-28"
         },
@@ -353,28 +374,13 @@
           "created": "2026-11-27"
         },
         {
-          "title": "Melodic Expectancy Crossmodally Biases Social Judgement",
-          "authors": "Joydeep Bhattacharya, Darragh Kevin Lynch",
-          "abstract": "Musical expectation is one important mechanism through which music shapes emotional experience. However, the transient nature of emotions induced by musical expectancy and their potential to crossmodally influence non-auditory perceptions remain poorly understood. Across three experiments ( N = 55), we demonstrate that musically induced pitch expectations can dynamically bias social judgement of concurrently presented visual stimuli. Participants rated neutral faces as more socially approachable when paired with expected versus unexpected notes. A recognition memory experiment ruled out memory-based processing fluency accounts. Expected notes were also rated as more pleasant, confirming a subjective valence difference associated with expectancy; however, pleasantness did not significantly mediate the crossmodal effect, suggesting that the present data do not provide clear evidence that expectancy-related influences on social judgement are fully explained by explicitly reported subjective valence. These findings, which generalise across musicians and non-musicians, support the affect-as-information framework and highlight the role of predictive mechanisms in shaping emotion and evaluative judgement across sensory modalities.",
-          "url": "https://doi.org/10.1177/03057356261499283",
-          "doi": "https://doi.org/10.1177/03057356261499283",
+          "title": "Mothers in Online Songwriting Groups Who Interpret What Happened More Similarly Feel More Connected",
+          "authors": "Neta Spiro, Michael F. Schober, A. C. Harkness, George Waddell, Rosie Perkins",
+          "abstract": "To what extent does thinking more like other participants about what happened in a multimodal group musical activity predict feeling more connected with the group? We ask this question as an add-on to a U.K. randomised controlled trial on how online group songwriting affected feelings of loneliness and social connectedness among mothers with symptoms of postnatal depression. The collaborative songwriting sessions, carried out in four separate synchronous Zoom groups over 6 consecutive weeks, included group members’ singing individually and together, talking, and listening to short live musical performances by workshop leaders. After the fourth session, group members independently listed three things that had struck them about the session and rated their level of closeness with the group using the Inclusion of Other in Self Scale. Before the next session, all members rated their agreement with anonymised versions of the statements made by everyone in their group. Levels of agreement with statements by others predicted feelings of connectedness with the group, which were not predicted by feelings about the leader or participants’ general levels of loneliness, social connectedness, or postnatal depression symptoms. Overlapping cognition about specific content of an interaction can predict feelings about musical collaborators.",
+          "url": "https://doi.org/10.1177/03057356261492190",
+          "doi": "https://doi.org/10.1177/03057356261492190",
           "filter": 0,
-          "created": "2026-11-23"
-        }
-      ],
-      "articles_hidden": []
-    },
-    {
-      "journal_full": "Technology, Mind, and Behavior",
-      "journal_short": "TMB",
-      "articles": [
-        {
-          "title": "Parents’ views about teens and tech: Parents have more to gain from a trust-based digital mindset versus one driven by fear.",
-          "authors": "Netta Weinstein, Andrew K. Przybylski, Nicole Legate",
-          "url": "https://doi.org/10.1037/tmb0000205",
-          "doi": "https://doi.org/10.1037/tmb0000205",
-          "filter": 0,
-          "created": "2026-11-23"
+          "created": "2026-11-30"
         }
       ],
       "articles_hidden": []
