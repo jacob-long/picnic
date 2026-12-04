@@ -1,18 +1,10 @@
 {
-  "update": "2026-12-01",
+  "update": "2026-12-04",
   "content": [
     {
       "journal_full": "Behavior Research Methods",
       "journal_short": "BRM",
       "articles": [
-        {
-          "title": "A reusable Bayesian IRT workflow for instrument validation: A tutorial with a small-sample case study in teacher belief measurement",
-          "authors": "Chi Zhang, Maria Pampaka",
-          "url": "https://doi.org/10.3758/s13428-026-03209-4",
-          "doi": "https://doi.org/10.3758/s13428-026-03209-4",
-          "filter": 0,
-          "created": "2026-11-25"
-        },
         {
           "title": "When can inferential confidence be trusted? Identifiability and observational equivalence in latent-procedure models",
           "authors": "Irene Gianeselli",
@@ -74,6 +66,14 @@
           "created": "2026-11-30"
         },
         {
+          "title": "Zero-frequency cells in the estimation of polychoric correlations: L-shaped tables and targeted remediation",
+          "authors": "Tong-Rong Yang",
+          "url": "https://doi.org/10.3758/s13428-026-03228-1",
+          "doi": "https://doi.org/10.3758/s13428-026-03228-1",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
           "title": "Empirical dynamic modeling for forecasting psychological time series",
           "authors": "Dong-Yu Yang, Inder Singh Chaudhary, Chih-hao Hsieh, Tsung-Ren Huang",
           "abstract": "Empirical dynamic modeling (EDM) is a data-driven forecasting approach for analyzing nonlinear and state-dependent dynamics in time-series data. This study evaluated EDM as a practical forecasting method for intensive longitudinal psychological time series, focusing on emotional dynamics. Using intensive longitudinal data from 101 participants reporting three emotional states (Happy, Angry, and Sad) across approximately 90 observations, we compared EDM with three commonly used approaches in behavioral research: the multivariate Ornstein–Uhlenbeck (OU) process, vector autoregression (VAR), and a lightweight transformer-based neural model. The forecasting performance was assessed using out-of-sample prediction errors. EDM achieved consistently lower prediction errors than linear models across all emotions and showed clear advantages over the neural model for Angry and Sad emotions, while performing comparably to the neural model for Happy. These results suggest that EDM is particularly effective for short, noisy emotional time series that may violate linear and stationary modeling assumptions. To benchmark model behavior under controlled conditions, we conducted a simulation study using a nonlinear dynamical system with a slowly drifting parameter. The simulation results were consistent with the empirical findings that EDM performed at least as well as the other models. Beyond predictive accuracy, EDM is also interpretable, showing how each person’s emotional states change over time. Overall, these results support EDM as a practical forecasting method for psychological time series.",
@@ -83,13 +83,38 @@
           "created": "2026-11-30"
         },
         {
-          "title": "Dyslexia Eye Tracking COrpus (DECO): First- and second-language book reading in adults with dyslexia",
-          "authors": "Sam Boeve, Lore François, Ella Salgado Figueroa, Esperanza Badaya, Louisa Bogaerts, Nicolas Dirix",
-          "abstract": "Openly available eye-tracking corpora have been indispensable for the progress in psycholinguistic theories of reading. Past corpus work extensively covered typical reading in a range of languages, but left reading difficulties relatively under-documented. In this article, we present a novel corpus, the Dyslexia Eye Tracking COrpus (DECO). It includes eye-tracking data collected from 20 Dutch–English bilingual adults in higher education with a diagnosis of developmental dyslexia. They read an entire novel (almost 60,000 words), with one half presented in their first language (Dutch) and the other half in their second language (English). After each chapter the participants answered multiple reading comprehension questions. Additionally, all participants completed several measures of linguistic abilities, including vocabulary, spelling, a 1-min reading test, and a language questionnaire. This corpus is the largest of its kind and is a direct extension of the existing Ghent Eye-Tracking Corpus (GECO) of typical reading. In combination with GECO, it provides researchers with a unique resource for studying naturalistic reading in dyslexia and its intersection with bilingualism. All data and materials are available on GitHub: https://github.com/SamBoeve/Dyslexia-Eyetracking-COrpus-DECO .",
-          "url": "https://doi.org/10.3758/s13428-026-03232-5",
-          "doi": "https://doi.org/10.3758/s13428-026-03232-5",
+          "title": "Modeling digit span test performance in cancer patients: Deficits in working memory capacity",
+          "authors": "Ruben D. Potthoff, Sanne B. Schagen, Joost A. Agelink van Rentergem",
+          "url": "https://doi.org/10.3758/s13428-026-03246-z",
+          "doi": "https://doi.org/10.3758/s13428-026-03246-z",
           "filter": 0,
-          "created": "2026-11-25"
+          "created": "2026-12-2"
+        },
+        {
+          "title": "How to design an experience sampling method (ESM) study with ESMira: A cookbook",
+          "authors": "Stefan Stieger, David Lewetz, Selina Volsa, David Willinger",
+          "abstract": "The experience sampling method (ESM) has become a central approach for capturing everyday experiences, yet the technical aspects of study setup can be challenging for researchers. ESMira is an open-source, decentralized ESM ecosystem that combines a web-based administration interface with Android and iOS apps, enabling researchers to design, deploy, and manage state-of-the-art, complex ESM studies on their own server infrastructure. In this tutorial, we provide a step-by-step “cookbook” for creating an ESM study with ESMira, using a longitudinal study on the election of Pope Leo XIV as a running example. We guide readers through project creation, questionnaire design, filters and triggers, introduce scripting with the Merlin language, and cover chart generation, summary scores, multilingual and group settings, reward handling, as well as study publication and monitoring. Particular emphasis is placed on practical tips, common pitfalls (e.g., notification limits, schedule changes, server outages), data integrity, and privacy-preserving features such as decentralized hosting, event logs, and an anonymous reward system. By combining concrete examples, ready-to-use study code, and links to openly available resources, this tutorial lowers the technical barrier to conducting high-quality ESM studies with ESMira and supports transparent, reproducible research workflows.",
+          "url": "https://doi.org/10.3758/s13428-026-03254-z",
+          "doi": "https://doi.org/10.3758/s13428-026-03254-z",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "A webcam-based tool for eye blink detection",
+          "authors": "Ronen Hershman, Yoav Bar-Anan, Hussam Abu Jaber, Avishai Henik, Ayelet Sapir",
+          "abstract": "In four experiments, we demonstrated the usefulness of a novel accessible platform for online blink dynamics experiments by investigating the relationship between blink dynamics and the release of attention. We used FaceMesh and MediaPipe to implement lightweight algorithms that detect blinks using standard webcams. Across experiments, participants responded to visual or auditory stimuli by blinking or pressing the spacebar, depending on the task. Experiment 1a demonstrated that our platform successfully detected intentional and unintentional eye blinks, corresponding to the different onset times of visual stimuli. Experiment 1b verified that our webcam-based tool obtained results similar to those obtained by an eye-tracker. Experiment 1c verified that the same results were obtained when the study was conducted with a commercial online participant pool. Experiment 2 replicated the results with auditory stimuli. Our finding that auditory attention followed a similar blink latency pattern to visual attention suggests that blink dynamics are temporally linked to the release of attention, regardless of the domain tested. These results provide practical validation of our tool, demonstrating its applicability for the investigation of attentional processes in web studies, with no need for specialized eye-tracking hardware.",
+          "url": "https://doi.org/10.3758/s13428-026-03247-y",
+          "doi": "https://doi.org/10.3758/s13428-026-03247-y",
+          "filter": 0,
+          "created": "2026-12-2"
+        },
+        {
+          "title": "Measuring bidirectional gaze: A replication and extension of the mutual gaze paradigm",
+          "authors": "Ivy Lee Fook Choy, Velika Kristianto, Alan Kingstone",
+          "url": "https://doi.org/10.3758/s13428-026-03259-8",
+          "doi": "https://doi.org/10.3758/s13428-026-03259-8",
+          "filter": 0,
+          "created": "2026-12-3"
         },
         {
           "title": "iTemplate2: An open-source python toolbox for automatic eye-movement analysis of dynamic facial stimuli",
@@ -98,24 +123,6 @@
           "doi": "https://doi.org/10.3758/s13428-026-03250-3",
           "filter": 0,
           "created": "2026-11-30"
-        },
-        {
-          "title": "AI-Faces by Illinois: A database of AI-generated faces depicting children",
-          "authors": "Tim Wei-Ting Chao, Junyi Mei, Iris Tianyi Shang, Enrique Macias, Zara Mkrtychian, Danyi Zhang, Sara A. Oh, Jasmin Serrano Rodriguez, Brenda C. Straka, Michael T. Rizzo",
-          "abstract": "Faces serve as gateways of impression formation during human interactions and are widely used as stimuli throughout psychological research. To source these stimuli, researchers often rely on established databases of photographs of adults’ and children’s faces or public image repositories like Google Images. Although these resources have proven valuable, there are important limitations, especially for research using images of children. This manuscript introduces a novel alternative to those databases: AI-Faces by Illinois, a database of 1152 photorealistic, AI-generated images depicting child faces that is freely available for non-commercial use (OSF link to images and norming data: https://osf.io/vurm5/ ; additional GitHub repository: https://github.com/AI-Face-By-Illinois/ai-face-by-illinois.github.io ;  https://creativecommons.org/licenses/by-nc/4.0/ ). These images vary systematically by perceived age (3, 6, 10, 15 years), gender (boy, girl), race/ethnicity (Black, East Asian, Latine, Middle Eastern/North African, Native American, Pacific Islander, South Asian, White), and emotional expression (ten smiling, four angry, and four frowning images per group). Two norming studies (Study 1: N = 1261, Study 2: N = 131) revealed that adults rated the AI-generated images as equally real as the photographs of children from existing databases and perceived them in line with their prompted age, gender, race/ethnicity, and emotion. The images also elicited perceptual biases similar to those documented in research using real faces, supporting their ecological validity. This manuscript highlights the methodological advantages and new ethical considerations of using AI-generated child faces in psychological research.",
-          "url": "https://doi.org/10.3758/s13428-026-03182-y",
-          "doi": "https://doi.org/10.3758/s13428-026-03182-y",
-          "filter": 0,
-          "created": "2026-11-25"
-        },
-        {
-          "title": "Introducing a transparent, locally usable tool for automated assessment of second language speech comprehensibility",
-          "authors": "Kazuya Saito-van Poeteren, Magdalena Kachlicka",
-          "abstract": "Comprehensibility, or listeners’ perceived ease of understanding, is a central construct in second language (L2) speech research. However, collecting comprehensibility ratings is time-consuming, labor-intensive, and hard to scale, as each new dataset typically requires recruiting listener panels and administering rating sessions. The present study introduces A-CAT, a transparent and locally usable tool for automated assessment of L2 speech comprehensibility. Unlike commercially restricted or black-box automated assessment systems, A-CAT uses a small set of theoretically motivated acoustic predictors indexing segmental, prosodic, and fluency dimensions of spontaneous speech. Across four studies, we trained the model on listener ratings of Japanese learners’ English picture descriptions, tested its performance with new speakers, examined its generalizability to oral interview speech, and evaluated its sensitivity to longitudinal change. The model showed strong agreement with human listeners in the training dataset ( r =  .75), replicated with new speakers ( r =  .74), generalized across task conditions ( r =  .74), and detected comprehensibility gains following speaking practice. A-CAT is distributed as a standalone application and can be run locally without programming knowledge or uploading speech data to external servers. The tool provides L2 speech researchers with a practical, interpretable, and privacy-conscious method for estimating comprehensibility from spontaneous speech.",
-          "url": "https://doi.org/10.3758/s13428-026-03226-3",
-          "doi": "https://doi.org/10.3758/s13428-026-03226-3",
-          "filter": 0,
-          "created": "2026-11-24"
         }
       ],
       "articles_hidden": []
@@ -133,8 +140,48 @@
           "created": "2026-11-27"
         },
         {
-          "title": "Beyond Human Diversity: AI Team Member’s Role in Shaping Team Performance",
-          "authors": "Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert-Blank",
+          "title": "XR-assisted exposure as a controlled medium to study therapeutic learning and human behavior",
+          "authors": "Franziska Miegel, Andre Pittig, Anna Brähler, Steffen Moritz, Luzie Lohse, Amir H. Yassari, Lara Rolvien, Lena Jelinek",
+          "url": "https://doi.org/10.1016/j.chb.2026.109281",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109281",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence",
+          "authors": "Ziyang Li, Jialei Zhang, Yan Wang",
+          "url": "https://doi.org/10.1016/j.chb.2026.109283",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109283",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "AI-mediated communication can reduce opinion-based network segregation",
+          "authors": "Faria Huq, Elijah L. Claggett, Hirokazu Shirado",
+          "url": "https://doi.org/10.1016/j.chb.2026.109265",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109265",
+          "filter": 0,
+          "created": "2026-12-1"
+        },
+        {
+          "title": "When Online Bonds Become Addictive: A Longitudinal Study on Parasocial Relationships and Problematic Live Streaming Use",
+          "authors": "Hengyue ZHANG, Haofeng LING, Hamed EKHTIARI, Christian MONTAG, Anise M.S. WU",
+          "url": "https://doi.org/10.1016/j.chb.2026.109282",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109282",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots",
+          "authors": "Weixi Zeng, Junyi Chen, Nainan Wen, Li Crystal Jiang",
+          "url": "https://doi.org/10.1016/j.chb.2026.109286",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109286",
+          "filter": 0,
+          "created": "2026-12-2"
+        },
+        {
+          "title": "Beyond human diversity: AI team member's role in shaping team performance",
+          "authors": "Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert",
           "url": "https://doi.org/10.1016/j.chb.2026.109280",
           "doi": "https://doi.org/10.1016/j.chb.2026.109280",
           "filter": 0,
@@ -147,9 +194,234 @@
           "doi": "https://doi.org/10.1016/j.chb.2026.109269",
           "filter": 0,
           "created": "2026-11-28"
+        },
+        {
+          "title": "Trust erodes, fatigue builds: How prompt uncertainty traps users in recrafting loops",
+          "authors": "Hui Yang, Jinqiang Wang, Peng Hu",
+          "url": "https://doi.org/10.1016/j.chb.2026.109097",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109097",
+          "filter": 0,
+          "created": "2026-6-23"
+        },
+        {
+          "title": "The work-related consequences of employees’ media-based political information consumption: A nine-wave weekly study during the 2024 U.S. presidential primary season",
+          "authors": "Ian M. Hughes, Nathan A. Bowling, Melissa G. Keith, Rebecca M. Brossoit, Andrea Bazzoli",
+          "url": "https://doi.org/10.1016/j.chb.2026.109118",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109118",
+          "filter": 0,
+          "created": "2026-7-4"
+        },
+        {
+          "title": "Neural emotional processing of personally recommended short-video content and depressive symptoms",
+          "authors": "Carole Leung, Stacie L. Warren, Lucie H. Nguyen, Christina Vlahakos, Carlos Busso, Alva Tang",
+          "url": "https://doi.org/10.1016/j.chb.2026.109098",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109098",
+          "filter": 0,
+          "created": "2026-6-25"
+        },
+        {
+          "title": "Too tired to be judged by humans: Social jetlag increases preference for AI through social anxiety",
+          "authors": "Xiaoyu Zhou, Yuxuan Chu, Liwei Zhang, Jianping Liang",
+          "url": "https://doi.org/10.1016/j.chb.2026.109082",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109082",
+          "filter": 0,
+          "created": "2026-6-17"
+        },
+        {
+          "title": "Is problematic smartphone use an independent risk marker for adolescent suicidal-thought trajectories? A person-centered, depression-adjusted analysis",
+          "authors": "Changmin Yoo",
+          "url": "https://doi.org/10.1016/j.chb.2026.109099",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109099",
+          "filter": 0,
+          "created": "2026-6-25"
+        },
+        {
+          "title": "Combining intergroup contact and outgroup embodiment in virtual reality: An exploratory test of backfire and secondary transfer effects of outgroup embodiment",
+          "authors": "Matilde Tassinari, Akimi Oyanagi, Tomohiro Amemiya",
+          "url": "https://doi.org/10.1016/j.chb.2026.109094",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109094",
+          "filter": 0,
+          "created": "2026-6-21"
+        },
+        {
+          "title": "Substratism: Conceptualizing and measuring moral bias against AI",
+          "authors": "Ali Ladak, Janet V.T. Pauketat, Jacy Reese Anthis, Steve Loughnan, Matti Wilks",
+          "url": "https://doi.org/10.1016/j.chb.2026.109120",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109120",
+          "filter": 0,
+          "created": "2026-7-7"
+        },
+        {
+          "title": "Dark personality traits and online toxicity: Linking self-reports to Reddit activity",
+          "authors": "Aldo Cerulli, Benedetta Tessa, Giuseppe La Selva, Oronzo Mazzeo, Lorenzo Cima, Lucia Monacis, Stefano Cresci",
+          "url": "https://doi.org/10.1016/j.chb.2026.109085",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109085",
+          "filter": 0,
+          "created": "2026-6-26"
+        },
+        {
+          "title": "Fake or trustworthy? A TCCM- and bibliometric-based hybrid review of online review research",
+          "authors": "Munmun Ghosh, Arindam Ghosh",
+          "url": "https://doi.org/10.1016/j.chb.2026.109121",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109121",
+          "filter": 0,
+          "created": "2026-7-11"
+        },
+        {
+          "title": "AI disclosure formats and user responses to AI-generated video: Evidence from a cross-national experiment",
+          "authors": "Yuya Shibuya, Yair Amichai-Hamburger",
+          "url": "https://doi.org/10.1016/j.chb.2026.109113",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109113",
+          "filter": 0,
+          "created": "2026-7-11"
+        },
+        {
+          "title": "Attentional priority for social reward is modulated by attentional bias toward game",
+          "authors": "Dongyu Liu, Xinyu Zhang, Boxiang Li, Christian Montag, Jon D. Elhai, Haibo Yang",
+          "url": "https://doi.org/10.1016/j.chb.2026.109117",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109117",
+          "filter": 0,
+          "created": "2026-7-10"
+        },
+        {
+          "title": "Enhancing human detection of real and hyperrealistic AI-generated faces",
+          "authors": "Tina Seabrooke, Mansi Pattni, Philip A. Higham",
+          "url": "https://doi.org/10.1016/j.chb.2026.109093",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109093",
+          "filter": 0,
+          "created": "2026-6-26"
+        },
+        {
+          "title": "Online consent misread: A mixed-method study on (cyber)rape culture's influence on sexual consent perceptions and responses to unsolicited genital images",
+          "authors": "Rocío Vizcaíno-Cuenca, Mónica Romero-Sánchez, Hugo Carretero-Dios",
+          "url": "https://doi.org/10.1016/j.chb.2026.109095",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109095",
+          "filter": 0,
+          "created": "2026-6-24"
+        },
+        {
+          "title": "Digital exploitation and vulnerability: A study of online exploited personalities",
+          "authors": "Dylan Hamza",
+          "url": "https://doi.org/10.1016/j.chb.2026.109110",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109110",
+          "filter": 0,
+          "created": "2026-7-5"
+        },
+        {
+          "title": "Mindfulness training in virtual reality for Borderline Personality Disorder symptoms: An analogue study",
+          "authors": "Yaren Chakmak, Crescent Jicol, Karin Petrini",
+          "url": "https://doi.org/10.1016/j.chb.2026.109106",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109106",
+          "filter": 0,
+          "created": "2026-7-4"
+        },
+        {
+          "title": "The creative tax of videoconferencing: How ideological diversity mitigates creativity losses in virtual teams",
+          "authors": "Daphna Shwartz-Asher, Yossef Tobol",
+          "url": "https://doi.org/10.1016/j.chb.2026.109125",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109125",
+          "filter": 0,
+          "created": "2026-7-11"
+        },
+        {
+          "title": "Watch before you play: The effect of connection to streamers in gaming videos on viewers’ subsequent game-playing satisfaction",
+          "authors": "Soyeon Lee, Andrew J. Weaver, John A. Velez",
+          "url": "https://doi.org/10.1016/j.chb.2026.109122",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109122",
+          "filter": 0,
+          "created": "2026-7-7"
+        },
+        {
+          "title": "Adolescent bystanders in technology-facilitated sexual dating abuse: A latent class analysis",
+          "authors": "Maria Vale, Denise Hines, Marlene Matos",
+          "url": "https://doi.org/10.1016/j.chb.2026.109091",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109091",
+          "filter": 0,
+          "created": "2026-6-21"
+        },
+        {
+          "title": "Multimodal imaging and transcriptomics reveal the pathway of mindfulness-mediated recovery in internet gaming disorder",
+          "authors": "Xuefeng Xu, Huabin Wang, Shaoyu Cui, Haosen Ni, Guang-Heng Dong",
+          "url": "https://doi.org/10.1016/j.chb.2026.109107",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109107",
+          "filter": 0,
+          "created": "2026-7-3"
+        },
+        {
+          "title": "Is faking it the new making it?: Exploring virtual influencers’ effectiveness in depression awareness campaign",
+          "authors": "Rachel X. Peng",
+          "url": "https://doi.org/10.1016/j.chb.2026.109119",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109119",
+          "filter": 0,
+          "created": "2026-7-6"
+        },
+        {
+          "title": "Empathy in leadership communication: Experimental evidence from two vignette studies on AI's role in message improvement and observers' perceptions",
+          "authors": "Didem Sedefoglu-Ulucak, Sandra Ohly, Joachim Schmelz",
+          "url": "https://doi.org/10.1016/j.chb.2026.109096",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109096",
+          "filter": 0,
+          "created": "2026-6-24"
+        },
+        {
+          "title": "Uncanny valley: Reinforcement sensitivity theory and vulnerability to influence by artificial intelligence-generated images online",
+          "authors": "Neil Shortland, Katelyn Smith",
+          "url": "https://doi.org/10.1016/j.chb.2026.109109",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109109",
+          "filter": 0,
+          "created": "2026-7-2"
+        },
+        {
+          "title": "Virtual proxemics “in the wild”: a cross-cultural comparison between Japanese and Italian adults recruited at public fairs",
+          "authors": "Matteo P. Lisi, Althea Frisanco, Anna Giometti, Giuseppe Perrone, Donato Ferri, Salvatore M. Aglioti",
+          "url": "https://doi.org/10.1016/j.chb.2026.109089",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109089",
+          "filter": 0,
+          "created": "2026-6-26"
+        },
+        {
+          "title": "Understanding the loneliness paradox of the digital age: Offline social support mediates the relationship between addictive social media use and loneliness – A gender comparison in the German general population",
+          "authors": "Julia Brailovskaia, Lena-Marie Precht, Svenja Schaumburg, Jürgen Margraf, Silvia Schneider",
+          "url": "https://doi.org/10.1016/j.chb.2026.109092",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109092",
+          "filter": 0,
+          "created": "2026-6-24"
+        },
+        {
+          "title": "The confounding role of gaming behavior calls for a re-evaluation of neurobiological models of gaming disorder",
+          "authors": "Wen-tao Lai, Xia Liu, Zi-yun Xu, Zhi Kong, Ping Ren, Zhi-feng Zhou, Ji-hui Yang, Hai Li, Gang-qiang Hou, Wen-tao Jiang",
+          "url": "https://doi.org/10.1016/j.chb.2026.109108",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109108",
+          "filter": 0,
+          "created": "2026-6-29"
+        },
+        {
+          "title": "The impact of affordances for emotional human–chatbot interaction on users’ willingness to self-disclose",
+          "authors": "Xu Zengzhan, Lei Mingpeng",
+          "url": "https://doi.org/10.1016/j.chb.2026.109111",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109111",
+          "filter": 0,
+          "created": "2026-7-2"
+        },
+        {
+          "title": "Young people evaluating online information credibility. Special issue synthesis",
+          "authors": "Nicolae Nistor, Yonty Friesem, Cristina Nistor, Rareş Beuran",
+          "url": "https://doi.org/10.1016/j.chb.2026.109086",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109086",
+          "filter": 0,
+          "created": "2026-6-18"
         }
       ],
-      "articles_hidden": []
+      "articles_hidden": [
+        {
+          "title": "Corrigendum to ‘Perceptions and adoption of AI in public relations: Innovation attributes, threats, and practical implications’ [Computers in Human Behavior 184C (2026) 109087]",
+          "authors": "Sung-Un Yang, Cen April Yue, Arunima Krishna, Donald K. Wright",
+          "url": "https://doi.org/10.1016/j.chb.2026.109123",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109123",
+          "filter": 1,
+          "created": "2026-7-9"
+        }
+      ]
     },
     {
       "journal_full": "Group Processes & Intergroup Relations",
@@ -189,20 +461,147 @@
           "created": "2026-11-27"
         },
         {
-          "title": "The role of intentions in punishment and compensatory decision-making",
-          "authors": "Anabela Cantiani, Alan Sanfey, Mirre Stallen",
-          "url": "https://doi.org/10.1016/j.jesp.2026.105028",
-          "doi": "https://doi.org/10.1016/j.jesp.2026.105028",
-          "filter": 0,
-          "created": "2026-11-24"
-        },
-        {
           "title": "Do I seem friendly, awkward, or creepy? Meta-perceptions of friendship bids predict social outcomes across the lifespan",
           "authors": "Caimiao Liu, Erin Young, Alison Nagel, Adrienne Wood",
           "url": "https://doi.org/10.1016/j.jesp.2026.105029",
           "doi": "https://doi.org/10.1016/j.jesp.2026.105029",
           "filter": 0,
           "created": "2026-11-27"
+        }
+      ],
+      "articles_hidden": []
+    },
+    {
+      "journal_full": "Journal of Personality and Social Psychology",
+      "journal_short": "JPSP",
+      "articles": [
+        {
+          "title": "Causal coherence: Structural dynamics of belief and attitude in moral trade-offs.",
+          "authors": "Aidan Runagall-McNaull, Yoshihisa Kashima, Simon M. Laham",
+          "url": "https://doi.org/10.1037/pspa0000496",
+          "doi": "https://doi.org/10.1037/pspa0000496",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Stability and change of social and emotional loneliness across the lifespan: Evidence from two large-scale longitudinal studies.",
+          "authors": "Anne Neuber, Naemi D. Brandt, Susanne Buecker",
+          "url": "https://doi.org/10.1037/pspp0000625",
+          "doi": "https://doi.org/10.1037/pspp0000625",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "How subjective power and gender-based structural power inequalities shape women’s sexual experiences and pleasure.",
+          "authors": "Verena Klein, Robert Körner, Rotem Kahalon, Tanja Oschatz, Dilan Kılıç, Terri D. Conley",
+          "url": "https://doi.org/10.1037/pspi0000534",
+          "doi": "https://doi.org/10.1037/pspi0000534",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Disclosing shortcomings in morality, sociability, and competence: Differing effects on trust.",
+          "authors": "Annabelle R. Roberts, Justin F. Landy, Emma E. Levine",
+          "url": "https://doi.org/10.1037/pspa0000502",
+          "doi": "https://doi.org/10.1037/pspa0000502",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Sharing experiences that involve proximal versus distal senses: Implications for social closeness.",
+          "authors": "Ayelet Hatzek, Ravit Nussinson, Ben Peled, Ori Levit-Mor, Nira Liberman",
+          "url": "https://doi.org/10.1037/pspa0000504",
+          "doi": "https://doi.org/10.1037/pspa0000504",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "“But what about my free speech?” Free speech appeals reduce accountability for bias.",
+          "authors": "Ivuoma Ngozi Onyeador, Felix Danbold, Kylie Michelle Davis",
+          "url": "https://doi.org/10.1037/pspa0000498",
+          "doi": "https://doi.org/10.1037/pspa0000498",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Of break-ups and new beginnings: Subjective event perceptions in adult attachment dynamics during relationship transitions.",
+          "authors": "Alex Christoph Traut, Fabian Gander, Rebekka Weidmann, William J. Chopik, Alexander Grob",
+          "url": "https://doi.org/10.1037/pspp0000622",
+          "doi": "https://doi.org/10.1037/pspp0000622",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Change perception at zero tolerance: How protected values bias sensitivity to social improvement.",
+          "authors": "Tobias Vogel, André Mata",
+          "url": "https://doi.org/10.1037/pspa0000497",
+          "doi": "https://doi.org/10.1037/pspa0000497",
+          "filter": 0,
+          "created": "2026-9-28"
+        },
+        {
+          "title": "Evaluating the predictive model for national life satisfaction from the world happiness report, between and within nations.",
+          "authors": "Michael A. Busseri",
+          "url": "https://doi.org/10.1037/pspp0000621",
+          "doi": "https://doi.org/10.1037/pspp0000621",
+          "filter": 0,
+          "created": "2026-9-10"
+        },
+        {
+          "title": "The impact of “relational” Artificial Intelligence on human well-being: A self-determination theory analysis.",
+          "authors": "Michael A. Irias, Norman B. Schmidt, Thomas E. Joiner, James K. McNulty",
+          "url": "https://doi.org/10.1037/pspi0000528",
+          "doi": "https://doi.org/10.1037/pspi0000528",
+          "filter": 0,
+          "created": "2026-6-22"
+        },
+        {
+          "title": "Contextual predictors of state loneliness: The role of social company, activity, location, and duration of contextual exposure.",
+          "authors": "Ina Busch, Debora Brickau, Maike Luhmann",
+          "url": "https://doi.org/10.1037/pspp0000619",
+          "doi": "https://doi.org/10.1037/pspp0000619",
+          "filter": 0,
+          "created": "2026-9-28"
+        },
+        {
+          "title": "The perceived whiteness of artificial intelligence.",
+          "authors": "Monica Gamez-Djokic, Adam Waytz",
+          "url": "https://doi.org/10.1037/pspi0000533",
+          "doi": "https://doi.org/10.1037/pspi0000533",
+          "filter": 0,
+          "created": "2026-9-3"
+        },
+        {
+          "title": "Dynamic processes in narcissism and affect across Chinese and American individuals: A registered report.",
+          "authors": "Yuping Liu, Bingtao Zhou, Leon P. Wendt, Elizabeth A. Edershile, Bo Yang, Aidan G. C. Wright, Johannes Zimmermann, Christopher J. Hopwood",
+          "url": "https://doi.org/10.1037/pspp0000612",
+          "doi": "https://doi.org/10.1037/pspp0000612",
+          "filter": 0,
+          "created": "2026-9-17"
+        },
+        {
+          "title": "Self-efficacy predicts differential neuroticism change in a smartphone-based intervention.",
+          "authors": "Michael D. Krämer, Amanda J. Wright, Peter Haehner, Johannes Zimmermann, Christoph Flückiger, Christopher J. Hopwood, Wiebke Bleidorn",
+          "url": "https://doi.org/10.1037/pspp0000610",
+          "doi": "https://doi.org/10.1037/pspp0000610",
+          "filter": 0,
+          "created": "2026-8-10"
+        },
+        {
+          "title": "From people to prompts: Understanding susceptibility to persuasion in conversations with artificial intelligence.",
+          "authors": "Geoff Tomaino, SungJin Jung",
+          "url": "https://doi.org/10.1037/pspi0000531",
+          "doi": "https://doi.org/10.1037/pspi0000531",
+          "filter": 0,
+          "created": "2026-9-14"
+        },
+        {
+          "title": "How will I know if you really like me? Assessing the role of appearance, behavior, and reciprocity for metaliking accuracy in initial social encounters.",
+          "authors": "Jana Bruns, Eva Bleckmann, Lisa M. Niemeyer, Mitja D. Back, Steffen Nestler",
+          "url": "https://doi.org/10.1037/pspp0000611",
+          "doi": "https://doi.org/10.1037/pspp0000611",
+          "filter": 0,
+          "created": "2026-9-3"
         }
       ],
       "articles_hidden": []
@@ -220,20 +619,20 @@
           "created": "2026-11-30"
         },
         {
-          "title": "Bayesian Nonparametric Models for Sparse and Flexible MIRT Structures",
-          "authors": "Pasquale Valentini, Sara Fontanella, Lara Fontanella",
-          "url": "https://doi.org/10.1080/00273171.2026.2766871",
-          "doi": "https://doi.org/10.1080/00273171.2026.2766871",
-          "filter": 0,
-          "created": "2026-11-24"
-        },
-        {
           "title": "It’s About Time: Intensive Longitudinal Modeling with Machine Learning Methods",
           "authors": "Sy-Miin Chow",
           "url": "https://doi.org/10.1080/00273171.2026.2755902",
           "doi": "https://doi.org/10.1080/00273171.2026.2755902",
           "filter": 0,
           "created": "2026-11-30"
+        },
+        {
+          "title": "Statistical Power of Random-Effects Meta-Analyses of Clinical Psychological Interventions",
+          "authors": "Rubén López-Nicolás, José Antonio López-López, Julio Sánchez-Meca, Alejandro Sandoval-Lentisco, Robbie C. M. van Aert",
+          "url": "https://doi.org/10.1080/00273171.2026.2747342",
+          "doi": "https://doi.org/10.1080/00273171.2026.2747342",
+          "filter": 0,
+          "created": "2026-12-2"
         }
       ],
       "articles_hidden": []
@@ -250,15 +649,6 @@
           "doi": "https://doi.org/10.1177/01461672261505279",
           "filter": 0,
           "created": "2026-11-27"
-        },
-        {
-          "title": "Keeping Score, Feeling Poor: Exchange Orientation Predicts Lower Relationship Satisfaction Through Diminished Gratitude",
-          "authors": "Haeyoung Gideon Park, Mustafa Anil Topal, Mariko L. Visserman, Amy Muise, Emily A. Impett",
-          "abstract": "Past research shows that exchange orientation—the tendency to expect direct reciprocity in relationships—predicts lower romantic relationship well-being. However, less is known about why this transactional mindset, often grounded in seemingly reasonable ideals of fairness and balance, can be detrimental. This research examined gratitude and indebtedness as key emotional processes underlying the adverse effects of exchange orientation. Across five independent studies ( N = 1,997), reduced felt gratitude consistently mediated the association between higher exchange orientation and lower romantic relationship satisfaction for both self and partner, emerging at both between- and within-person levels, cross-sectionally and longitudinally. In contrast, mediation via expressed gratitude was less consistent, and indebtedness generally failed to account for the link. These findings clarify why exchange orientation may undermine relationship well-being, identifying erosion of gratitude as a central pathway whereby individuals perceive relational benefits as running ledgers of obligations rather than spontaneous expressions of care and interdependence.",
-          "url": "https://doi.org/10.1177/01461672261504853",
-          "doi": "https://doi.org/10.1177/01461672261504853",
-          "filter": 0,
-          "created": "2026-11-25"
         },
         {
           "title": "Neutrality Is Not Benign: White Respondents’ Neutral Feelings About Interactions With Black Partners Predict Worse Interaction Outcomes",
@@ -279,24 +669,6 @@
           "created": "2026-11-27"
         },
         {
-          "title": "Moral Motive Attributions Drive Desires for Dialogue Over Punishment",
-          "authors": "Raihan Alam, Tage S. Rai",
-          "abstract": "In five experiments, we examined the motives people ascribe in cases of harm and their consequences for conflict resolution. In Experiments 1A and 1B ( N = 935), participants recalled their own harmful acts as morally motivated, but harm done to them as anti-socially motivated. In Experiment 2 ( N = 681), participants preferred dialogue over punishment when offenders were morally motivated. This effect was partially mediated by perceptions that moralistic offenders possess greater moral character and are more receptive to dialogue. In Experiment 3 ( N = 534), participants were more likely to assume they had transgressed, improve their behavior, and refrain from retaliation when punishers were morally motivated. In Experiment 4 ( N = 506), choosing dialogue over punishment reduced third-party perceptions of victims’ anger, disapproval, and harm, without affecting perceptions of offenders. Moral motive attributions thus shape preferences for dialogue or punishment, responses to punishment, and perceptions of victims and offenders.",
-          "url": "https://doi.org/10.1177/01461672261504850",
-          "doi": "https://doi.org/10.1177/01461672261504850",
-          "filter": 0,
-          "created": "2026-11-25"
-        },
-        {
-          "title": "Social Influence in the Age of Artificial Intelligence: Preference for Humans Does Not Deter Artificial Intelligence Influence",
-          "authors": "Constanza Musso, Andreas Kappes",
-          "abstract": "Artificial intelligence (AI) is becoming a source of social influence. But people often prefer human over AI sources (algorithm aversion/preference for humans), which might prevent AI from influencing humans. However, we outline a theoretical framework that suggests that preferences do not play a causal role in influence. To test this framework, we investigated under which conditions preferences predict AI influence. Participants ( N = 1,254) indicated their adviser preference and then made incentivised decisions while receiving advice from AI or human advisers. Participants preferred human over AI advisers but were influenced by AI and humans similarly. A strong aversion to AI advisers had no (Study 1) or a trivial relation (Study 2 and 3) with AI influence, which was explained by confounding variables. When manipulated, preferences did not predict advice-taking, but adviser trustworthiness and competence did (Study 3). Our results suggest that for predicting AI influence, understanding domain-specific social cognitions, not preferences, is critical.",
-          "url": "https://doi.org/10.1177/01461672261506408",
-          "doi": "https://doi.org/10.1177/01461672261506408",
-          "filter": 0,
-          "created": "2026-11-26"
-        },
-        {
           "title": "Gender Stereotypes, Identity, and Occupational Interests: Testing Pathways of Balanced Identity Development in Adolescents’ Gender Cognitions",
           "authors": "Joyce J. Endendijk",
           "abstract": "Occupational gender segregation persists partly because gender cognitions (e.g., stereotypes, identity, and interests) are thought to form a self-reinforcing, balanced network. Yet longitudinal evidence for this balanced-congruity principle, and for the specific pathways through which such balance is achieved, is lacking, particularly during adolescence. Using two-wave data from three Dutch adolescent samples spanning early to late adolescence ( N = 964, 53% girls, ages 10–17 years), three directional pathways (stereotype-emulation, stereotype construction, identity construction) were tested, linking gender stereotypes (self-reported and implicit), gender typicality of identity, and gender-typical occupational interest over time. Evidence for balanced-congruity across cognitions was limited and age-specific: only among late adolescents did implicit gender-science stereotypes and occupational interest reciprocally reinforce one another over time, supporting both stereotype-emulation and stereotype-construction pathways. Findings suggest that balanced networks of gender cognitions consolidate late in adolescence and operate primarily through implicitly rather than explicitly assessed stereotypes, pointing to a specific developmental window and cognition for intervention.",
@@ -309,35 +681,40 @@
       "articles_hidden": []
     },
     {
-      "journal_full": "Psychological Science",
-      "journal_short": "PsychSci",
+      "journal_full": "Psychological Bulletin",
+      "journal_short": "PsychBull",
       "articles": [
         {
-          "title": "Evaluating the Ecological Validity and Mechanism of a Generative Model-Based Decomposition of Affective Variability",
-          "authors": "Ryan Yan Yan, Don Chamith Halahakoon, Michael Browning",
-          "abstract": "Affective variability is a pervasive phenomenon with important implications for cognition, behavior, and well-being. Yet the broad concept of variability may conflate distinct processes, such as transient fluctuations versus more sustained shifts. Computational approaches like reinforcement learning (RL) offer a mechanistic framework for these processes, but they are often studied in artificial settings, raising questions about ecological validity. We combined an RL task with real-world experience sampling from 332 adult Prolific participants. Using a Bayesian filter, we decomposed affective variability into short-lived affective noise and longer-term affective volatility . In the RL task, noise was driven by recent outcomes, whereas volatility reflected more distant ones. Notably, task-based noise and volatility selectively mapped onto their real-world experience-sampling method (ESM) counterparts, whereas conventional measures did not show such specificity. These findings provide a mechanistic account of distinct timescales underlying affective variability and demonstrate the ecological validity of laboratory tasks for studying real-world affect dynamics.",
-          "url": "https://doi.org/10.1177/09567976261496284",
-          "doi": "https://doi.org/10.1177/09567976261496284",
+          "title": "Examination of the benefits of inhibitory retrieval strategies across human fear extinction and exposure-based interventions: A qualitative and meta-analytic review.",
+          "authors": "Sarah C. Jessup, Bunmi O. Olatunji",
+          "url": "https://doi.org/10.1037/bul0000539",
+          "doi": "https://doi.org/10.1037/bul0000539",
           "filter": 0,
-          "created": "2026-11-24"
+          "created": "2026-12-3"
         },
         {
-          "title": "Movies’ Content Features Predict the Personalities of Their Fans",
-          "authors": "Gideon Nave, Peter J. Rentfrow, Sudeep Bhatia",
-          "abstract": "Movies are a central form of entertainment and cultural expression, yet little is known about how their content aligns with the psychological traits of their audiences. We link movie characteristics and contents with the aggregate Big Five personalities of social-media users from a large, international sample who “liked” them. Movie content, captured by text keywords, predicts aggregate audience personalities beyond genre, demographics, and attributes like quality and popularity. An online experiment ( N = 1,018 adults) demonstrates that these content-based personality predictions are behaviorally relevant for choices and evaluations involving new movies and participants. We further provide fine-grained mappings between personality and movie features, including quality, popularity, genre, psychological themes, and unique concepts. Our findings reveal systematic links between personality and movie preferences, showing that people favor content that resonates with their thoughts, emotions, and behaviors. This research enables scalable, automated audience psychographic assessment based on content features, offering insights into personality-driven media preferences.",
-          "url": "https://doi.org/10.1177/09567976261498023",
-          "doi": "https://doi.org/10.1177/09567976261498023",
+          "title": "On the crucial role of community support for transparent research syntheses.",
+          "authors": "Blair T. Johnson",
+          "url": "https://doi.org/10.1037/bul0000536",
+          "doi": "https://doi.org/10.1037/bul0000536",
           "filter": 0,
-          "created": "2026-11-24"
+          "created": "2026-12-3"
         },
         {
-          "title": "Commentary: Abortion Attitudes and Laws Are About Gender Beliefs and Gender Inequality",
-          "authors": "P. J. Henry, Kate Hawks",
-          "abstract": "Brandt and Maner’s (2024) article in Psychological Science linked opposition to abortion with evolutionary pressures arising from high-mortality environments. Extending their analysis, we argue that such approaches overlook the critical role of gender beliefs and gender inequality in understanding abortion attitudes and laws. Using cross-national data and reproducing Brandt and Maner’s methodology, we show that when controlling for indices of gender inequality and gender-role beliefs, the previously observed relationship between mortality risk and abortion restrictiveness disappears. These results suggest that attitudes and laws concerning abortion are more robustly related to gender, rather than to ecological imperatives. We discuss the implications for evolutionary theory, gender equality, and public policy.",
-          "url": "https://doi.org/10.1177/09567976261505374",
-          "doi": "https://doi.org/10.1177/09567976261505374",
+          "title": "Decoding speech modulation across registers: A Bayesian network meta-analysis of acoustic patterns in infant-, foreigner-, and pet-directed speech.",
+          "authors": "Yu Zhang, Jin Wang, Min Zhu, Zhongzheng Zhang, Fei Chen",
+          "url": "https://doi.org/10.1037/bul0000543",
+          "doi": "https://doi.org/10.1037/bul0000543",
           "filter": 0,
-          "created": "2026-11-24"
+          "created": "2026-12-3"
+        },
+        {
+          "title": "When power tempers risk-taking: A meta-analytic review on the moderating role of diverse pathways to other-orientation.",
+          "authors": "Eftychia Stamkou, František Bartoš, Andrew Choi, Cameron Anderson",
+          "url": "https://doi.org/10.1037/bul0000538",
+          "doi": "https://doi.org/10.1037/bul0000538",
+          "filter": 0,
+          "created": "2026-12-3"
         }
       ],
       "articles_hidden": []
@@ -381,6 +758,29 @@
           "doi": "https://doi.org/10.1177/03057356261492190",
           "filter": 0,
           "created": "2026-11-30"
+        }
+      ],
+      "articles_hidden": []
+    },
+    {
+      "journal_full": "Psychology of Popular Media",
+      "journal_short": "PPM",
+      "articles": [
+        {
+          "title": "When AI feels like a romantic partner: Perceived interactivity, attachment anxiety, and parasocial romantic relationship with generative AI.",
+          "authors": "Siyu Jin, Fang Xu, Zihui Yuan, Jiacheng Guo, Kuai Song, Gengfeng Niu, Zongkui Zhou",
+          "url": "https://doi.org/10.1037/ppm0000713",
+          "doi": "https://doi.org/10.1037/ppm0000713",
+          "filter": 0,
+          "created": "2026-12-3"
+        },
+        {
+          "title": "Thinking about dating on Rednote: How metacognitive involvement and privacy concerns relate to romantic intentions.",
+          "authors": "Tian You, Ziyi Xiao, Linsha Liu",
+          "url": "https://doi.org/10.1037/ppm0000714",
+          "doi": "https://doi.org/10.1037/ppm0000714",
+          "filter": 0,
+          "created": "2026-12-3"
         }
       ],
       "articles_hidden": []
