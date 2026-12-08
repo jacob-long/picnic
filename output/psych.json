@@ -1,69 +1,17 @@
 {
-  "update": "2026-12-07",
+  "update": "2026-12-08",
   "content": [
     {
       "journal_full": "Behavior Research Methods",
       "journal_short": "BRM",
       "articles": [
         {
-          "title": "When can inferential confidence be trusted? Identifiability and observational equivalence in latent-procedure models",
-          "authors": "Irene Gianeselli",
-          "url": "https://doi.org/10.3758/s13428-026-03237-0",
-          "doi": "https://doi.org/10.3758/s13428-026-03237-0",
+          "title": "Using online panels to collect self-reported and device-based sleep duration data: Examining sources of variation in a data donation study",
+          "authors": "Stefan A. Lipman, Andrea Pogliano, Dorien Beeres, Lili L. Kókai, Georg Granic, Joost Oude Groeniger, Kirsten Rohde, Hans van Kippersluis",
+          "url": "https://doi.org/10.3758/s13428-026-03239-y",
+          "doi": "https://doi.org/10.3758/s13428-026-03239-y",
           "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "Age of acquisition for English multi-word expressions (MWEs): Estimates from a large language model fine-tuned by crowdsourced human ratings",
-          "authors": "Clarence Green, Marc Brysbaert, Minghua Wu, Anthony Pak-Hin Kong",
-          "abstract": "Age of acquisition (AoA) is a widely used variable that estimates when a lexical item is first understood. Existing English AoA norms have been highly influential in psycholinguistics, education, language acquisition, speech-language pathology, and natural language processing, but have focused primarily on single words. Little information is availed for multi-word expressions (MWEs), despite their central role in language use, vocabulary acquisition, representation, and processing. The current study contributes AoA estimates for 80,586 English MWEs using a large language model, GPT-4.1-mini, fine-tuned on newly collected crowdsourced human ratings. Ratings were obtained from 96 US-based native English speakers via Prolific, yielding 47,163 ratings for ~ 3,999 MWEs. After reliability screening, 3,667 best linear unbiased predictor (BLUP)-adjusted means were used for large language model (LLM) fine-tuning and validation. Fine-tuning substantially improved alignment with hold-out human ratings. The standard GPT-4.1-mini output correlated with human estimates at r = .67, whereas the model fine-tuned on 3,000 items reached r = .85. A final model trained on all reliable crowdsourced estimates comprised estimated AoAs for the full MWE list. Results showed relationships with existing psycholinguistic variables aligned with those for single-word AoAs, including that previously acquired MWEs tended to be more familiar, useful, and frequent. The estimates exhibited predictive validity against test-based student vocabulary data and explained additional variance beyond frequency, utility, and familiarity. These findings indicate that fine-tuned LLMs can provide useful large-scale AoA estimates for MWEs when grounded in human ratings. The new resource is available via OSF ( https://tinyurl.com/3e828fj8 ), and an interactive webpage has been developed for users: https://cgg-projects.github.io/MWEs/ .",
-          "url": "https://doi.org/10.3758/s13428-026-03257-w",
-          "doi": "https://doi.org/10.3758/s13428-026-03257-w",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "A practical tutorial for implementing fMRI experiments with jsPsych",
-          "authors": "Xiong Hu, Yen-Wen Chen, Josué García-Arch, Gabriela Rosenblau, Christoph W. Korn",
-          "abstract": "jsPsych is widely used for online behavioral experiments but also supports offline laboratory use, opening possibilities for neurophysiological research. However, the practical value of these applications has received far less attention. This tutorial uses functional magnetic resonance imaging (fMRI) to show how existing jsPsych-based experiments can be adapted for scanner-based use. We review the current landscape of behavioral experiment software and highlight an overlooked methodological application of jsPsych in fMRI research. Because supported browsers are often already installed, jsPsych typically requires no additional software installation or separate runtime configuration, limiting setup-related problems. We outline how jsPsych can handle three core technical requirements of fMRI experiments: synchronization with scanner acquisition, response collection through scanner-compatible input devices, and temporal control over stimulus presentation and event logging. On this basis, we provide a step-by-step implementation guide for researchers new to jsPsych and those adapting existing jsPsych experiments for fMRI. Starting with local setup, the guide uses configurable code to demonstrate scanner trigger integration and temporal alignment, button-box responses using native multiple-choice and adapted continuous-slider formats, and structured data saving (code available at https://osf.io/z2xmh/ ). We further discuss practical considerations, including workflow organization, data management, hardware setup, and compatibility testing prior to formal data collection. More broadly, using jsPsych may simplify cross-site deployment and maintain task consistency across research stages, providing a shared basis for multimodal data integration. From an open-science perspective, it may also enhance portability, transparency, and reproducibility.",
-          "url": "https://doi.org/10.3758/s13428-026-03245-0",
-          "doi": "https://doi.org/10.3758/s13428-026-03245-0",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "Retrospective video recall for analyzing cognitive processes in naturalistic explanations",
-          "authors": "Stefan Lazarov, Michael E. Schaffer, Viviane Gladow, Hendrik Buschmeier, Heike M. Buhl, Angela Grimminger",
-          "abstract": "In this paper, we discuss the application of retrospective video recall for the assessment of cognitive processes, such as understanding and mental models, in explanatory interactions. We aim to reflect on the benefits and limitations of video recall compared with another self-report method, the think-aloud method. To do so, we present empirical results from three interdisciplinary research projects that used video recall to qualitatively and quantitatively assess cognitive and behavioral phenomena in everyday explanations. In all three projects, video recall was conducted as a post-hoc procedure following the recording of dyadic face-to-face explanations of board games. The design of the video recall procedure differed across individual projects because they pursued different research objectives, namely the investigation of (1) an interlocutor’s multimodal signals of understanding, (2) changes in assumptions about an interlocutor’s dispositional and situational knowledge, and (3) the fine-grained assessment of an interlocutor’s developing understanding of domain knowledge aspects, analyzed separately for mechanistic and functional explanatory stances. By discussing the benefits and the limitations of each procedure, this article reflects critically on video recall as a versatile research method for analyzing multimodal behavior and cognitive processing in human interactions.",
-          "url": "https://doi.org/10.3758/s13428-026-03244-1",
-          "doi": "https://doi.org/10.3758/s13428-026-03244-1",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "Non-invasive measurements of visual sensitivity using eye tracking and visual evoked potentials in young alert macaques",
-          "authors": "Shu Wang, Yuanyang Huang, Jiahao Tu, Xiaochun Wang, Rui Liu, Shahab Zarei, Hong Liu, Ian M. Andolina",
-          "url": "https://doi.org/10.3758/s13428-026-03240-5",
-          "doi": "https://doi.org/10.3758/s13428-026-03240-5",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "EyeSort: an EEGLAB-integrated toolbox for behaviorally informed event marking in EEG-EM co-registered reading data",
-          "authors": "Brandon Snyder, Sara Milligan, Elizabeth R. Schotter",
-          "abstract": "Co-registration of electroencephalography (EEG) and eye tracking offers unique insights into cognitive processes during natural reading. However, identifying which eye fixation a neural response should be time-locked to is a critical decision point because neural responses (i.e., fixation-related brain potentials; FRPs) likely differ depending on the nature of the eye movements that follow and/or precede them. Therefore, the inferential strength of analyses of FRPs during natural reading depends on whether critical fixation events are contextualized within their surrounding eye movement sequences (e.g., regressions, refixations, and skipping). To this end, we developed the EyeSort toolbox, an open-source MATLAB-based plugin that integrates with the EEGLAB toolbox to facilitate the “sorting”(i.e., categorization and insertion of event markers) of specific fixations to facilitate analyses of co-registration data from sentence reading studies (in its current implementation, specifically those employing single-line presentations and fixed-width fonts). EyeSort allows for post hoc labeling of fixation events in synchronized datasets using eye-tracker-recorded fixation markers, experimentally relevant regions of interest, and user-defined behavioral criteria and supports both graphical user interface (GUI)-based and scripted batch processing. The resulting annotation of eye movement events in EEG data structures allows for a range of downstream analysis approaches (e.g., traditional event-related potential [ERP] averaging, deconvolution modeling, time–frequency analysis). EyeSort’s overall purpose is to provide a user-friendly, transparent, and reproducible method for selecting, labeling, and contextualizing neural responses within complex sequences of oculomotor behaviors in co-registration studies of natural sentence reading.",
-          "url": "https://doi.org/10.3758/s13428-026-03242-3",
-          "doi": "https://doi.org/10.3758/s13428-026-03242-3",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "Tracking attention using RIFT with a consumer-monitor setup",
-          "authors": "Kabir Arora, Ü. Gülce Çelik, Lasse Dietz, J. Leon Kenemans, Stefan Van der Stigchel, Surya Gayet, Samson Chota",
-          "url": "https://doi.org/10.3758/s13428-026-03248-x",
-          "doi": "https://doi.org/10.3758/s13428-026-03248-x",
-          "filter": 0,
-          "created": "2026-11-30"
+          "created": "2026-12-7"
         },
         {
           "title": "Zero-frequency cells in the estimation of polychoric correlations: L-shaped tables and targeted remediation",
@@ -74,13 +22,13 @@
           "created": "2026-12-3"
         },
         {
-          "title": "Empirical dynamic modeling for forecasting psychological time series",
-          "authors": "Dong-Yu Yang, Inder Singh Chaudhary, Chih-hao Hsieh, Tsung-Ren Huang",
-          "abstract": "Empirical dynamic modeling (EDM) is a data-driven forecasting approach for analyzing nonlinear and state-dependent dynamics in time-series data. This study evaluated EDM as a practical forecasting method for intensive longitudinal psychological time series, focusing on emotional dynamics. Using intensive longitudinal data from 101 participants reporting three emotional states (Happy, Angry, and Sad) across approximately 90 observations, we compared EDM with three commonly used approaches in behavioral research: the multivariate Ornstein–Uhlenbeck (OU) process, vector autoregression (VAR), and a lightweight transformer-based neural model. The forecasting performance was assessed using out-of-sample prediction errors. EDM achieved consistently lower prediction errors than linear models across all emotions and showed clear advantages over the neural model for Angry and Sad emotions, while performing comparably to the neural model for Happy. These results suggest that EDM is particularly effective for short, noisy emotional time series that may violate linear and stationary modeling assumptions. To benchmark model behavior under controlled conditions, we conducted a simulation study using a nonlinear dynamical system with a slowly drifting parameter. The simulation results were consistent with the empirical findings that EDM performed at least as well as the other models. Beyond predictive accuracy, EDM is also interpretable, showing how each person’s emotional states change over time. Overall, these results support EDM as a practical forecasting method for psychological time series.",
-          "url": "https://doi.org/10.3758/s13428-026-03236-1",
-          "doi": "https://doi.org/10.3758/s13428-026-03236-1",
+          "title": "Identifying themes in open-ended survey responses using BERTopic: A tutorial for behavioral, social, and educational researchers",
+          "authors": "Can Ash Wang, Yuxiao Zhang, Yukiko Maeda",
+          "abstract": "Open-ended (OE) survey responses can provide rich, nuanced insights into the respondents’ experiences, yet their analysis presents challenges due to high variability, unstructured formats, and the labor intensity of manual sorting. Recent advances in natural language processing offer scalable alternatives, but practical guidance for applying these methods in behavioral research remains limited. This tutorial introduces BERTopic, a transformer-based topic modeling approach, as an assistive, human-in-the-loop method for analyzing OE survey data. We provide a step-by-step workflow, including text embedding, dimensionality reduction, clustering, and topic representation, with an emphasis on transparency, interpretability, and reproducibility. Using responses from the 2024 Student Experience in the Research University (SERU) survey, we demonstrate how BERTopic can be implemented to identify thematic structure in highly varied textual data. We discuss model selection and perform parameter tuning, using both quantitative evaluation metrics and qualitative manual review, to optimize the model. Our illustrative example highlights that BERTopic effectively groups responses based on semantic similarity rather than surface-level textual overlap, enabling the detection of themes across varied expressions. However, results also underscore the importance of human judgment in validating and interpreting outputs, as topic models cannot yet fully capture contextual nuance or intent. We conclude that BERTopic is a valuable tool for exploratory analysis of large-scale OE data when integrated with systematic human oversight, offering a balanced approach that provides both scalability and accuracy.",
+          "url": "https://doi.org/10.3758/s13428-026-03258-9",
+          "doi": "https://doi.org/10.3758/s13428-026-03258-9",
           "filter": 0,
-          "created": "2026-11-30"
+          "created": "2026-12-7"
         },
         {
           "title": "Modeling digit span test performance in cancer patients: Deficits in working memory capacity",
@@ -89,6 +37,15 @@
           "doi": "https://doi.org/10.3758/s13428-026-03246-z",
           "filter": 0,
           "created": "2026-12-2"
+        },
+        {
+          "title": "Parallax error in commercial wearable eye trackers: Effects of viewing distance on gaze accuracy",
+          "authors": "Diederick C. Niehorster, Alberto Pettenella, Giulio Marano, Marco Carminati, Luca Merigo, Marcus Nyström",
+          "abstract": "Wearable eye trackers are often used in settings where participants view objects at varying distances. Wearable eye tracker designs where the scene camera is not coaxial with the eyes may exhibit parallax error: systematic gaze shifts when viewing and calibration distances differ. While this issue has been discussed theoretically, investigations of parallax error in commercial eye trackers for representative viewing distances are largely lacking. We examined six wearable eye trackers in two tasks: 1) walking while maintaining fixation of a central point (distance range 10 cm–6 m) and 2) fixating targets at two distances (2 m and 30 cm) and different viewing directions at 8 $$^\\circ $$ ∘ eccentricity. All examined eye trackers exhibited viewing-distance-dependent gaze shifts, particularly for near targets ( $$\\ge 10^\\circ $$ ≥ 10 ∘ error at $$&lt;30\\text {cm}$$ &lt; 30 cm ). Errors were largely independent of viewing direction. These findings show that viewing-distance-dependent gaze shifts, possibly due to parallax error, significantly affect gaze-signal accuracy in modern wearable eye trackers. Both researchers using wearable eye tracking and eye tracker developers should address this problem when designing studies or eye trackers.",
+          "url": "https://doi.org/10.3758/s13428-026-03215-6",
+          "doi": "https://doi.org/10.3758/s13428-026-03215-6",
+          "filter": 0,
+          "created": "2026-12-7"
         },
         {
           "title": "How to design an experience sampling method (ESM) study with ESMira: A cookbook",
@@ -115,14 +72,6 @@
           "doi": "https://doi.org/10.3758/s13428-026-03259-8",
           "filter": 0,
           "created": "2026-12-3"
-        },
-        {
-          "title": "iTemplate2: An open-source python toolbox for automatic eye-movement analysis of dynamic facial stimuli",
-          "authors": "Naiqi G. Xiao, Rafael Román-Caballero, Wei Fang, Sara Ripley, Danyang Han, Laurel J. Trainor",
-          "url": "https://doi.org/10.3758/s13428-026-03250-3",
-          "doi": "https://doi.org/10.3758/s13428-026-03250-3",
-          "filter": 0,
-          "created": "2026-11-30"
         }
       ],
       "articles_hidden": []
@@ -131,6 +80,14 @@
       "journal_full": "Computers in Human Behavior",
       "journal_short": "CHB",
       "articles": [
+        {
+          "title": "Ghost in the Machine: Biased AI Output About Stigmatized Groups Erodes Trust in AI Systems",
+          "authors": "Wyeth Rossi, Alex Borgella",
+          "url": "https://doi.org/10.1016/j.chb.2026.109284",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109284",
+          "filter": 0,
+          "created": "2026-12-7"
+        },
         {
           "title": "Benchmarking Large Language Models for Depression Screening Across Generations, Reasoning Strategies, and Modalities using Standardised Clinical Interview Data",
           "authors": "Sehwan Moon, Yihyun Kim, Aram Lee, Jeong Eun Kim, Seihyoung Lee, Min Jhon, Ju-wan Kim, Hwamin Lee",
@@ -188,20 +145,20 @@
           "created": "2026-12-2"
         },
         {
-          "title": "Beyond human diversity: AI team member's role in shaping team performance",
-          "authors": "Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert",
-          "url": "https://doi.org/10.1016/j.chb.2026.109280",
-          "doi": "https://doi.org/10.1016/j.chb.2026.109280",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
           "title": "When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI",
           "authors": "Gabriel R. Lau, Eddie M.W. Tong, Yeun Joon Kim, Andree Hartanto",
           "url": "https://doi.org/10.1016/j.chb.2026.109276",
           "doi": "https://doi.org/10.1016/j.chb.2026.109276",
           "filter": 0,
           "created": "2026-12-4"
+        },
+        {
+          "title": "Using Virtual Reality to Improve Eyewitness Memory in Young and Older Adults",
+          "authors": "Stella M. Ilg, Jürgen M. Kaufmann, Stefan R. Schweinberger",
+          "url": "https://doi.org/10.1016/j.chb.2026.109279",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109279",
+          "filter": 0,
+          "created": "2026-12-7"
         },
         {
           "title": "Trust erodes, fatigue builds: How prompt uncertainty traps users in recrafting loops",
@@ -348,6 +305,14 @@
           "created": "2026-6-21"
         },
         {
+          "title": "When should we use Virtual Reality? Comparing interactive VR with desktop and narrative perspective-taking in poverty simulations",
+          "authors": "S.G. Bos, J. Heller, M.M.B. van der Werf, E. Brüggen",
+          "url": "https://doi.org/10.1016/j.chb.2026.109294",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109294",
+          "filter": 0,
+          "created": "2026-12-8"
+        },
+        {
           "title": "Multimodal imaging and transcriptomics reveal the pathway of mindfulness-mediated recovery in internet gaming disorder",
           "authors": "Xuefeng Xu, Huabin Wang, Shaoyu Cui, Haosen Ni, Guang-Heng Dong",
           "url": "https://doi.org/10.1016/j.chb.2026.109107",
@@ -435,15 +400,6 @@
       "journal_full": "Group Processes & Intergroup Relations",
       "journal_short": "GPIR",
       "articles": [
-        {
-          "title": "Reducing Older Employees’ Disengagement in Response to Age-Based Stereotype Threat: The Promise and Limits of Social Group Membership",
-          "authors": "Courtney von Hippel, Sarah V. Bentley, Sophie Coulon, Naomi Mecklenburgh, Catherine Haslam",
-          "abstract": "Older employees are vulnerable to age-based stereotype threat, which is associated with disengagement from work. In Study 1 ( N = 341), we found that older employees who belonged to more supportive, positive groups reported weaker associations between stereotype threat and disengagement. In Study 2 ( N = 376), we experimentally tested whether making group memberships salient via an online Social Identity Mapping (oSIM) manipulation would buffer older employees from stereotype threat or its disengagement consequences. Although stereotype threat was again associated with indicators of disengagement, the group salience manipulation had no effect. These findings suggest that although group memberships may function as protective resources in real-world contexts, experimentally increasing their salience may be challenging or not sufficient to mitigate acute stereotype threat.",
-          "url": "https://doi.org/10.1177/13684302261506288",
-          "doi": "https://doi.org/10.1177/13684302261506288",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
         {
           "title": "Democrats and Republicans Hold Similarly Gendered Mental Images of Ideal Politicians",
           "authors": "Wilson N. Merrell, Lei Fan, Claire Gothreau, Lasse Laustsen",
@@ -611,22 +567,6 @@
       "journal_short": "MBR",
       "articles": [
         {
-          "title": "A Unified Framework for Simultaneously Modeling Omitted and Not-Reached Items: Innovations in Handling Missing Data in Large-Scale Educational Assessments",
-          "authors": "Jialing Tan, Jiwei Zhang, Guanghui Cheng, Jiang Hu",
-          "url": "https://doi.org/10.1080/00273171.2026.2755903",
-          "doi": "https://doi.org/10.1080/00273171.2026.2755903",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "It’s About Time: Intensive Longitudinal Modeling with Machine Learning Methods",
-          "authors": "Sy-Miin Chow",
-          "url": "https://doi.org/10.1080/00273171.2026.2755902",
-          "doi": "https://doi.org/10.1080/00273171.2026.2755902",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
           "title": "Statistical Power of Random-Effects Meta-Analyses of Clinical Psychological Interventions",
           "authors": "Rubén López-Nicolás, José Antonio López-López, Julio Sánchez-Meca, Alejandro Sandoval-Lentisco, Robbie C. M. van Aert",
           "url": "https://doi.org/10.1080/00273171.2026.2747342",
@@ -649,24 +589,6 @@
           "doi": "https://doi.org/10.1177/01461672261506416",
           "filter": 0,
           "created": "2026-12-4"
-        },
-        {
-          "title": "Neutrality Is Not Benign: White Respondents’ Neutral Feelings About Interactions With Black Partners Predict Worse Interaction Outcomes",
-          "authors": "Hyun Joon Park, Karen Gasper",
-          "abstract": "Does feeling neutral about engaging in an interracial conversation hinder the interaction? We hypothesized that neutral feelings, not feeling one way or the other, would lead to less favorable views of the interaction, lower ratings of one’s partner, and less willingness for future interactions. These effects could stem from neutrality increasing disengagement and/or feelings of threat. In 3 studies ( N = 819), White respondents completed an online, interracial interaction about race-related issues with an ostensible Black partner. In all studies, controlling for other emotions, feeling more neutral about the interaction was associated with worse interaction outcomes. Mediational analyses revealed that neutrality had this effect because it produced disengagement, rather than threat, during the interaction. In Study 3, learning (vs. performance) goals mitigated the negative association between neutrality and interaction outcomes. Thus, neutral feelings are a unique barrier to effective interracial interactions, and learning goals might help mitigate their negative consequences.",
-          "url": "https://doi.org/10.1177/01461672261497427",
-          "doi": "https://doi.org/10.1177/01461672261497427",
-          "filter": 0,
-          "created": "2026-11-30"
-        },
-        {
-          "title": "Gender Stereotypes, Identity, and Occupational Interests: Testing Pathways of Balanced Identity Development in Adolescents’ Gender Cognitions",
-          "authors": "Joyce J. Endendijk",
-          "abstract": "Occupational gender segregation persists partly because gender cognitions (e.g., stereotypes, identity, and interests) are thought to form a self-reinforcing, balanced network. Yet longitudinal evidence for this balanced-congruity principle, and for the specific pathways through which such balance is achieved, is lacking, particularly during adolescence. Using two-wave data from three Dutch adolescent samples spanning early to late adolescence ( N = 964, 53% girls, ages 10–17 years), three directional pathways (stereotype-emulation, stereotype construction, identity construction) were tested, linking gender stereotypes (self-reported and implicit), gender typicality of identity, and gender-typical occupational interest over time. Evidence for balanced-congruity across cognitions was limited and age-specific: only among late adolescents did implicit gender-science stereotypes and occupational interest reciprocally reinforce one another over time, supporting both stereotype-emulation and stereotype-construction pathways. Findings suggest that balanced networks of gender cognitions consolidate late in adolescence and operate primarily through implicitly rather than explicitly assessed stereotypes, pointing to a specific developmental window and cognition for intervention.",
-          "url": "https://doi.org/10.1177/01461672261507117",
-          "doi": "https://doi.org/10.1177/01461672261507117",
-          "filter": 0,
-          "created": "2026-11-30"
         }
       ],
       "articles_hidden": []
@@ -733,13 +655,13 @@
           "created": "2026-12-5"
         },
         {
-          "title": "Mothers in Online Songwriting Groups Who Interpret What Happened More Similarly Feel More Connected",
-          "authors": "Neta Spiro, Michael F. Schober, A. C. Harkness, George Waddell, Rosie Perkins",
-          "abstract": "To what extent does thinking more like other participants about what happened in a multimodal group musical activity predict feeling more connected with the group? We ask this question as an add-on to a U.K. randomised controlled trial on how online group songwriting affected feelings of loneliness and social connectedness among mothers with symptoms of postnatal depression. The collaborative songwriting sessions, carried out in four separate synchronous Zoom groups over 6 consecutive weeks, included group members’ singing individually and together, talking, and listening to short live musical performances by workshop leaders. After the fourth session, group members independently listed three things that had struck them about the session and rated their level of closeness with the group using the Inclusion of Other in Self Scale. Before the next session, all members rated their agreement with anonymised versions of the statements made by everyone in their group. Levels of agreement with statements by others predicted feelings of connectedness with the group, which were not predicted by feelings about the leader or participants’ general levels of loneliness, social connectedness, or postnatal depression symptoms. Overlapping cognition about specific content of an interaction can predict feelings about musical collaborators.",
-          "url": "https://doi.org/10.1177/03057356261492190",
-          "doi": "https://doi.org/10.1177/03057356261492190",
+          "title": "Does Playing Music Predict Young Adults’ Political Attitudes? Findings From the Socio-Economic Panel Study (2001–2021)",
+          "authors": "Gunter Kreutz, Naomi Ziv, Michael Feldhaus",
+          "abstract": "Leisure activities, such as playing music, music listening, or playing sports, can enrich the lives and influence the development of young people. They have both personal and societal value and might, therefore, interact with political socialization. Thus, there is a need to explore the associations between leisure and political attitudes in the transition from adolescence to adulthood. We used a longitudinal data set as supplied by the German Socio-Economic Panel Study. We applied linear regression models in which the extent of leisure engagement in playing music , music listening , and playing sports predicted leftist versus rightist political attitudes of the same individuals as measured once after they reached the age of 18 years. We observed differential patterns of associations across analyses. The most consistent finding was that playing music indicated significantly higher leftist and lower rightist political attitudes after controlling for potential confounders, including parental political attitude. These results suggest a significant association between playing music in adolescence and political attitude of the same individuals as young adults. This finding underscores the need to further explore adolescent behaviors and activities in the formation of political attitudes as they enter adulthood.",
+          "url": "https://doi.org/10.1177/03057356261504273",
+          "doi": "https://doi.org/10.1177/03057356261504273",
           "filter": 0,
-          "created": "2026-11-30"
+          "created": "2026-12-7"
         }
       ],
       "articles_hidden": []
