@@ -1,5 +1,5 @@
 {
-  "update": "2026-12-10",
+  "update": "2026-12-11",
   "content": [
     {
       "journal_full": "Behavior Research Methods",
@@ -22,14 +22,6 @@
           "created": "2026-12-8"
         },
         {
-          "title": "Zero-frequency cells in the estimation of polychoric correlations: L-shaped tables and targeted remediation",
-          "authors": "Tong-Rong Yang",
-          "url": "https://doi.org/10.3758/s13428-026-03228-1",
-          "doi": "https://doi.org/10.3758/s13428-026-03228-1",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
           "title": "Identifying themes in open-ended survey responses using BERTopic: A tutorial for behavioral, social, and educational researchers",
           "authors": "Can Ash Wang, Yuxiao Zhang, Yukiko Maeda",
           "abstract": "Open-ended (OE) survey responses can provide rich, nuanced insights into the respondents’ experiences, yet their analysis presents challenges due to high variability, unstructured formats, and the labor intensity of manual sorting. Recent advances in natural language processing offer scalable alternatives, but practical guidance for applying these methods in behavioral research remains limited. This tutorial introduces BERTopic, a transformer-based topic modeling approach, as an assistive, human-in-the-loop method for analyzing OE survey data. We provide a step-by-step workflow, including text embedding, dimensionality reduction, clustering, and topic representation, with an emphasis on transparency, interpretability, and reproducibility. Using responses from the 2024 Student Experience in the Research University (SERU) survey, we demonstrate how BERTopic can be implemented to identify thematic structure in highly varied textual data. We discuss model selection and perform parameter tuning, using both quantitative evaluation metrics and qualitative manual review, to optimize the model. Our illustrative example highlights that BERTopic effectively groups responses based on semantic similarity rather than surface-level textual overlap, enabling the detection of themes across varied expressions. However, results also underscore the importance of human judgment in validating and interpreting outputs, as topic models cannot yet fully capture contextual nuance or intent. We conclude that BERTopic is a valuable tool for exploratory analysis of large-scale OE data when integrated with systematic human oversight, offering a balanced approach that provides both scalability and accuracy.",
@@ -48,23 +40,6 @@
           "created": "2026-12-7"
         },
         {
-          "title": "How to design an experience sampling method (ESM) study with ESMira: A cookbook",
-          "authors": "Stefan Stieger, David Lewetz, Selina Volsa, David Willinger",
-          "abstract": "The experience sampling method (ESM) has become a central approach for capturing everyday experiences, yet the technical aspects of study setup can be challenging for researchers. ESMira is an open-source, decentralized ESM ecosystem that combines a web-based administration interface with Android and iOS apps, enabling researchers to design, deploy, and manage state-of-the-art, complex ESM studies on their own server infrastructure. In this tutorial, we provide a step-by-step “cookbook” for creating an ESM study with ESMira, using a longitudinal study on the election of Pope Leo XIV as a running example. We guide readers through project creation, questionnaire design, filters and triggers, introduce scripting with the Merlin language, and cover chart generation, summary scores, multilingual and group settings, reward handling, as well as study publication and monitoring. Particular emphasis is placed on practical tips, common pitfalls (e.g., notification limits, schedule changes, server outages), data integrity, and privacy-preserving features such as decentralized hosting, event logs, and an anonymous reward system. By combining concrete examples, ready-to-use study code, and links to openly available resources, this tutorial lowers the technical barrier to conducting high-quality ESM studies with ESMira and supports transparent, reproducible research workflows.",
-          "url": "https://doi.org/10.3758/s13428-026-03254-z",
-          "doi": "https://doi.org/10.3758/s13428-026-03254-z",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "Measuring bidirectional gaze: A replication and extension of the mutual gaze paradigm",
-          "authors": "Ivy Lee Fook Choy, Velika Kristianto, Alan Kingstone",
-          "url": "https://doi.org/10.3758/s13428-026-03259-8",
-          "doi": "https://doi.org/10.3758/s13428-026-03259-8",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
           "title": "Praasper: VAD-enhanced automatic speech annotation for psycholinguistic research",
           "authors": "Zhengyuan Liu, Takuhon Yamashita, Haoyun Zhang",
           "url": "https://doi.org/10.3758/s13428-026-03273-w",
@@ -80,20 +55,20 @@
       "journal_short": "CHB",
       "articles": [
         {
-          "title": "Impact of Exergames on Cognition in Midlife and Older Age: A Bayesian Meta-Analysis",
-          "authors": "Marc Yangüez, Quentin Coppola, Esteban Sebastian Lelo de Larrea- Mancera, Chloe Lee, Jessica Fan, Eesha Gangal, Sierra Hall, Pankil Bhatt, Aaron Seitz, Susanne M. Jaeggi, Arthur F. Kramer, Amy Shirong Lu",
-          "url": "https://doi.org/10.1016/j.chb.2026.109273",
-          "doi": "https://doi.org/10.1016/j.chb.2026.109273",
-          "filter": 0,
-          "created": "2026-12-9"
-        },
-        {
           "title": "Ghost in the machine: Biased AI output about stigmatized groups erodes trust in AI systems",
           "authors": "Wyeth Rossi, Alex Borgella",
           "url": "https://doi.org/10.1016/j.chb.2026.109284",
           "doi": "https://doi.org/10.1016/j.chb.2026.109284",
           "filter": 0,
           "created": "2026-12-7"
+        },
+        {
+          "title": "Impact of Exergames on Cognition in Midlife and Older Age: A Bayesian Meta-Analysis",
+          "authors": "Marc Yangüez, Quentin Coppola, Esteban Sebastian Lelo de Larrea- Mancera, Chloe Lee, Jessica Fan, Eesha Gangal, Sierra Hall, Pankil Bhatt, Aaron Seitz, Susanne M. Jaeggi, Arthur F. Kramer, Amy Shirong Lu",
+          "url": "https://doi.org/10.1016/j.chb.2026.109273",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109273",
+          "filter": 0,
+          "created": "2026-12-9"
         },
         {
           "title": "Benchmarking large language models for depression screening across generations, reasoning strategies, and modalities using standardised clinical interview data",
@@ -104,36 +79,12 @@
           "created": "2026-12-5"
         },
         {
-          "title": "XR-assisted exposure as a controlled medium to study therapeutic learning and human behavior",
-          "authors": "Franziska Miegel, Andre Pittig, Anna Brähler, Steffen Moritz, Luzie Lohse, Amir H. Yassari, Lara Rolvien, Lena Jelinek",
-          "url": "https://doi.org/10.1016/j.chb.2026.109281",
-          "doi": "https://doi.org/10.1016/j.chb.2026.109281",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "Congruity or violation: Reactions to recommendations by gendered artificial intelligence",
-          "authors": "Ziyang Li, Jialei Zhang, Yan Wang",
-          "url": "https://doi.org/10.1016/j.chb.2026.109283",
-          "doi": "https://doi.org/10.1016/j.chb.2026.109283",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
           "title": "AI advice in legal decision-making shapes discretionary judgments and empathic engagement",
           "authors": "Eva-Madeleine Schmidt, Erik Tuchtfeld, Mengchen Dong",
           "url": "https://doi.org/10.1016/j.chb.2026.109293",
           "doi": "https://doi.org/10.1016/j.chb.2026.109293",
           "filter": 0,
           "created": "2026-12-5"
-        },
-        {
-          "title": "When online bonds become addictive: A longitudinal study on parasocial relationships and problematic live streaming use",
-          "authors": "Hengyue Zhang, Haofeng Ling, Hamed Ekhtiari, Christian Montag, Anise M.S. Wu",
-          "url": "https://doi.org/10.1016/j.chb.2026.109282",
-          "doi": "https://doi.org/10.1016/j.chb.2026.109282",
-          "filter": 0,
-          "created": "2026-12-3"
         },
         {
           "title": "Gaming motives, social presence, and Internet Gaming Disorder: A dyadic actor–partner interdependence mediation approach",
@@ -182,6 +133,14 @@
           "doi": "https://doi.org/10.1016/j.chb.2026.109279",
           "filter": 0,
           "created": "2026-12-7"
+        },
+        {
+          "title": "RoleQuorum VR: A Role-Based System for Collaborative Decision-Making in Simulated Lunar Rover Missions",
+          "authors": "Armin Mostafavi, Tong Bill Xu, Wenqian Niu, Josh Qualtieri, Ty Clark, Daniel L. Herman, Saleh Kalantari",
+          "url": "https://doi.org/10.1016/j.chb.2026.109297",
+          "doi": "https://doi.org/10.1016/j.chb.2026.109297",
+          "filter": 0,
+          "created": "2026-12-10"
         }
       ],
       "articles_hidden": []
@@ -213,6 +172,14 @@
           "doi": "https://doi.org/10.1016/j.jesp.2026.105033",
           "filter": 0,
           "created": "2026-12-6"
+        },
+        {
+          "title": "Beyond dislike: When groups feel hated or dehumanized and why it matters for intergroup conflict",
+          "authors": "Islam Borinca, Esra Yalçın Tankır, Sevim Mustafa",
+          "url": "https://doi.org/10.1016/j.jesp.2026.105031",
+          "doi": "https://doi.org/10.1016/j.jesp.2026.105031",
+          "filter": 0,
+          "created": "2026-12-10"
         }
       ],
       "articles_hidden": []
@@ -222,60 +189,20 @@
       "journal_short": "JPSP",
       "articles": [
         {
-          "title": "Causal coherence: Structural dynamics of belief and attitude in moral trade-offs.",
-          "authors": "Aidan Runagall-McNaull, Yoshihisa Kashima, Simon M. Laham",
-          "url": "https://doi.org/10.1037/pspa0000496",
-          "doi": "https://doi.org/10.1037/pspa0000496",
+          "title": "Ducks out of water? The fit between personal political ideology and community realities regulates vulnerability to social risk.",
+          "authors": "Sandra L. Murray, Veronica M. Lamarche, Gabriela S. Pascuzzi, Corey Allred, Mark D. Seery, James K. McNulty",
+          "url": "https://doi.org/10.1037/pspi0000539",
+          "doi": "https://doi.org/10.1037/pspi0000539",
           "filter": 0,
-          "created": "2026-12-3"
+          "created": "2026-12-10"
         },
         {
-          "title": "Stability and change of social and emotional loneliness across the lifespan: Evidence from two large-scale longitudinal studies.",
-          "authors": "Anne Neuber, Naemi D. Brandt, Susanne Buecker",
-          "url": "https://doi.org/10.1037/pspp0000625",
-          "doi": "https://doi.org/10.1037/pspp0000625",
+          "title": "Age-graded and retirement-related interest development in later adulthood.",
+          "authors": "Lena Roemer, Ted Schwaba, Christopher D. Nye",
+          "url": "https://doi.org/10.1037/pspp0000624",
+          "doi": "https://doi.org/10.1037/pspp0000624",
           "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "How subjective power and gender-based structural power inequalities shape women’s sexual experiences and pleasure.",
-          "authors": "Verena Klein, Robert Körner, Rotem Kahalon, Tanja Oschatz, Dilan Kılıç, Terri D. Conley",
-          "url": "https://doi.org/10.1037/pspi0000534",
-          "doi": "https://doi.org/10.1037/pspi0000534",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "Disclosing shortcomings in morality, sociability, and competence: Differing effects on trust.",
-          "authors": "Annabelle R. Roberts, Justin F. Landy, Emma E. Levine",
-          "url": "https://doi.org/10.1037/pspa0000502",
-          "doi": "https://doi.org/10.1037/pspa0000502",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "Sharing experiences that involve proximal versus distal senses: Implications for social closeness.",
-          "authors": "Ayelet Hatzek, Ravit Nussinson, Ben Peled, Ori Levit-Mor, Nira Liberman",
-          "url": "https://doi.org/10.1037/pspa0000504",
-          "doi": "https://doi.org/10.1037/pspa0000504",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "“But what about my free speech?” Free speech appeals reduce accountability for bias.",
-          "authors": "Ivuoma Ngozi Onyeador, Felix Danbold, Kylie Michelle Davis",
-          "url": "https://doi.org/10.1037/pspa0000498",
-          "doi": "https://doi.org/10.1037/pspa0000498",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "Of break-ups and new beginnings: Subjective event perceptions in adult attachment dynamics during relationship transitions.",
-          "authors": "Alex Christoph Traut, Fabian Gander, Rebekka Weidmann, William J. Chopik, Alexander Grob",
-          "url": "https://doi.org/10.1037/pspp0000622",
-          "doi": "https://doi.org/10.1037/pspp0000622",
-          "filter": 0,
-          "created": "2026-12-3"
+          "created": "2026-12-10"
         }
       ],
       "articles_hidden": []
@@ -297,40 +224,24 @@
       "articles_hidden": []
     },
     {
-      "journal_full": "Psychological Bulletin",
-      "journal_short": "PsychBull",
+      "journal_full": "Psychological Methods",
+      "journal_short": "PM",
       "articles": [
         {
-          "title": "Examination of the benefits of inhibitory retrieval strategies across human fear extinction and exposure-based interventions: A qualitative and meta-analytic review.",
-          "authors": "Sarah C. Jessup, Bunmi O. Olatunji",
-          "url": "https://doi.org/10.1037/bul0000539",
-          "doi": "https://doi.org/10.1037/bul0000539",
+          "title": "Systematic measurement error in the intervention outcome.",
+          "authors": "Reeta Kankaanpää",
+          "url": "https://doi.org/10.1037/met0000881",
+          "doi": "https://doi.org/10.1037/met0000881",
           "filter": 0,
-          "created": "2026-12-3"
+          "created": "2026-12-10"
         },
         {
-          "title": "On the crucial role of community support for transparent research syntheses.",
-          "authors": "Blair T. Johnson",
-          "url": "https://doi.org/10.1037/bul0000536",
-          "doi": "https://doi.org/10.1037/bul0000536",
+          "title": "Power prediction and sample size planning for dynamic structural equation modeling: A machine learning approach using the shiny app DSEMpwr.",
+          "authors": "Minglan Li, Yue Xiao, Hongyun Liu",
+          "url": "https://doi.org/10.1037/met0000883",
+          "doi": "https://doi.org/10.1037/met0000883",
           "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "Decoding speech modulation across registers: A Bayesian network meta-analysis of acoustic patterns in infant-, foreigner-, and pet-directed speech.",
-          "authors": "Yu Zhang, Jin Wang, Min Zhu, Zhongzheng Zhang, Fei Chen",
-          "url": "https://doi.org/10.1037/bul0000543",
-          "doi": "https://doi.org/10.1037/bul0000543",
-          "filter": 0,
-          "created": "2026-12-3"
-        },
-        {
-          "title": "When power tempers risk-taking: A meta-analytic review on the moderating role of diverse pathways to other-orientation.",
-          "authors": "Eftychia Stamkou, František Bartoš, Andrew Choi, Cameron Anderson",
-          "url": "https://doi.org/10.1037/bul0000538",
-          "doi": "https://doi.org/10.1037/bul0000538",
-          "filter": 0,
-          "created": "2026-12-3"
+          "created": "2026-12-10"
         }
       ],
       "articles_hidden": []
@@ -408,20 +319,35 @@
       "journal_short": "PPM",
       "articles": [
         {
-          "title": "When AI feels like a romantic partner: Perceived interactivity, attachment anxiety, and parasocial romantic relationship with generative AI.",
-          "authors": "Siyu Jin, Fang Xu, Zihui Yuan, Jiacheng Guo, Kuai Song, Gengfeng Niu, Zongkui Zhou",
-          "url": "https://doi.org/10.1037/ppm0000713",
-          "doi": "https://doi.org/10.1037/ppm0000713",
+          "title": "Twist and delight: How narrative reversal strategies in comedy short videos relate to audience emotional expression and engagement.",
+          "authors": "Zijian Guo, Wenying Pan, Qi Ma",
+          "url": "https://doi.org/10.1037/ppm0000711",
+          "doi": "https://doi.org/10.1037/ppm0000711",
           "filter": 0,
-          "created": "2026-12-3"
+          "created": "2026-12-10"
         },
         {
-          "title": "Thinking about dating on Rednote: How metacognitive involvement and privacy concerns relate to romantic intentions.",
-          "authors": "Tian You, Ziyi Xiao, Linsha Liu",
-          "url": "https://doi.org/10.1037/ppm0000714",
-          "doi": "https://doi.org/10.1037/ppm0000714",
+          "title": "Social media as a context for daily well-being: Hassles and uplifts beyond offline experiences.",
+          "authors": "Malinda Desjarlais",
+          "url": "https://doi.org/10.1037/ppm0000715",
+          "doi": "https://doi.org/10.1037/ppm0000715",
           "filter": 0,
-          "created": "2026-12-3"
+          "created": "2026-12-10"
+        }
+      ],
+      "articles_hidden": []
+    },
+    {
+      "journal_full": "Technology, Mind, and Behavior",
+      "journal_short": "TMB",
+      "articles": [
+        {
+          "title": "Calibrating reliance on generative AI without feedback.",
+          "authors": "Richard Pak, Ericka Rovira, Anne Collins McLaughlin, Randall W. Engle",
+          "url": "https://doi.org/10.1037/tmb0000249",
+          "doi": "https://doi.org/10.1037/tmb0000249",
+          "filter": 0,
+          "created": "2026-12-10"
         }
       ],
       "articles_hidden": []
