@@ -1,10 +1,19 @@
 {
-  "update": "2026-12-11",
+  "update": "2026-12-12",
   "content": [
     {
       "journal_full": "American Journal of Political Science",
       "journal_short": "AJPS",
       "articles": [
+        {
+          "title": "Stacking the charges: Prosecutorial discretion in criminal charging decisions",
+          "authors": "Tom S. Clark",
+          "abstract": "Prosecutorial discretion is an inherent part of the legal system and a primary form of unilateral administrative power. That discretion has been highlighted a potential source of racial disparities in criminal justice but typically remains shrouded in secrecy and difficult to study. This paper evaluates racial disparities in prosecutors' criminal charging decisions in felony cases by assessing whether prosecutors stack weaker charges against Black defendants than they do against White defendants using an outcome test framework. Using data from the Cook County State Attorney's Office, I find that prosecutors add more secondary charges to cases with Black defendants than cases with White defendants. Moreover, Black defendants are less likely than their White counterparts to be convicted on a given secondary charge. I interpret this finding as evidence that prosecutors bring weaker cases against Black defendants than they do against White defendants.",
+          "url": "https://doi.org/10.1111/ajps.70097",
+          "doi": "https://doi.org/10.1111/ajps.70097",
+          "filter": 0,
+          "created": "2026-12-11"
+        },
         {
           "title": "Lifting the fog of nonviolent war: How protest movements signal peacefulness",
           "authors": "Matthew Cebul, Jonathan Pinckney, Brandon Sims",
@@ -79,6 +88,30 @@
           "doi": "https://doi.org/10.1017/s0007123426101896",
           "filter": 0,
           "created": "2026-12-9"
+        },
+        {
+          "title": "Democratic Norms and Belief Systems in Mass Publics",
+          "authors": "Mark Pickup, Eric Groenendyk, Erik O. Kimbrough, Laura Stephenson, Allison Harell, Laura French Bourgeois",
+          "abstract": "Despite widespread concern over democratic norm erosion in governments, scholars debate whether erosion extends to mass publics. We provide clarity by distinguishing democratic norms from democratic beliefs, conceptualizing democratic beliefs as a system of beliefs constrained by norms, and showing how subtle framing effects can erode apparently robust belief systems. Canada, a long-stable democracy, serves as our case study. Results from a two-wave panel survey ( N = 2,003) show strong democratic norms: Canadians expect other Canadians to hold democratic beliefs. These expectations constrain the Canadian democratic belief system, producing strong, stable, and unambivalent democratic beliefs. However, norm dependence also makes democracy vulnerable. In a wave 2 experiment, we expose a random subset of participants to the beliefs observed in wave 1. When framed positively (for example, 70 per cent agree) norms and beliefs remain strong, but negative framing (for example, 30 per cent disagree) erodes democratic norms, reducing belief in democratic principles.",
+          "url": "https://doi.org/10.1017/s0007123426101884",
+          "doi": "https://doi.org/10.1017/s0007123426101884",
+          "filter": 0,
+          "created": "2026-12-11"
+        }
+      ],
+      "articles_hidden": []
+    },
+    {
+      "journal_full": "Electoral Studies",
+      "journal_short": "ElectStud",
+      "articles": [
+        {
+          "title": "A Peronist September, a liberal October: Selective mobilization and electoral reversal in Argentina’s 2025 elections",
+          "authors": "Ernesto Calvo, Gonzalo Elizondo, Rodrigo Zarazaga",
+          "url": "https://doi.org/10.1016/j.electstud.2026.103201",
+          "doi": "https://doi.org/10.1016/j.electstud.2026.103201",
+          "filter": 0,
+          "created": "2026-12-11"
         }
       ],
       "articles_hidden": []
@@ -120,43 +153,13 @@
       "journal_short": "PA",
       "articles": [
         {
-          "title": "Caliper Synthetic Matching: Generalized Radius Matching with Local Synthetic Controls",
-          "authors": "Jonathan Che, Xiang Meng, Luke Miratrix",
-          "abstract": "Matching promises transparent causal inferences for observational data, making it an intuitive approach for many applications. In practice, however, standard matching methods often perform poorly compared to modern approaches, such as response-surface modeling and optimized balancing weights. We propose caliper synthetic matching (CSM) to address these challenges while preserving simple and transparent matches and match diagnostics. CSM extends coarsened exact matching (CEM) by incorporating general distance metrics, adaptive calipers and locally constructed synthetic controls. Theoretically, we establish that CSM is a monotonic imbalance bounding matching method that inherits standard bounds on marginal balance and bias. We additionally provide a bound on joint covariate balance through Wasserstein distance bounds. We prove that synthetic control reweighting within matched sets can remove additional bias as compared to standard matching and demonstrate that CSM provides tighter bias control than CEM for equivalent caliper sizes. For inference, we apply a variant of a method developed by Abadie and Imbens that enables valid inference without relying on bootstrap methods. With simulation, we illustrate how CSM can outperform modern matching methods in settings where joint balance matters. We demonstrate its practical utility through an empirical application.",
-          "url": "https://doi.org/10.1017/pan.2026.10066",
-          "doi": "https://doi.org/10.1017/pan.2026.10066",
+          "title": "Using Issue Attitudes as Group-Level Predictors to Measure Opinion in Districts and Cities with Small Surveys",
+          "authors": "John Murphy",
+          "abstract": "In this article, I show that including survey-derived measures of district- and city-level issue attitudes as geographic group-level predictors in an MRP model and using lasso regularization improves the accuracy of opinion estimates. I call this approach Lasso MRP+i. Furthermore, I demonstrate that the target issue’s divisiveness (the absolute gap in support between Democrats and Republicans) and the Brier score of the hierarchical model provide useful guidance for forecasting the performance of this approach. The empirical results of this article suggest that by using Lasso MRP+i in combination with publicly available large-scale opinion surveys, such as the Cooperative Election Study or Nationscape, scholars can estimate opinion in congressional districts with a sample size of 1,000, opinion in state senate districts with a sample size of 2,500 and opinion in state house districts and cities with a sample size of 5,000.",
+          "url": "https://doi.org/10.1017/pan.2026.10076",
+          "doi": "https://doi.org/10.1017/pan.2026.10076",
           "filter": 0,
-          "created": "2026-12-4"
-        }
-      ],
-      "articles_hidden": []
-    },
-    {
-      "journal_full": "Political Behavior",
-      "journal_short": "PolBehav",
-      "articles": [
-        {
-          "title": "Why are Ideologues Perceived as More Electable?",
-          "authors": "Hans J. G. Hassell, Neil Visalvanich",
-          "url": "https://doi.org/10.1007/s11109-026-10226-8",
-          "doi": "https://doi.org/10.1007/s11109-026-10226-8",
-          "filter": 0,
-          "created": "2026-12-4"
-        }
-      ],
-      "articles_hidden": []
-    },
-    {
-      "journal_full": "Political Geography",
-      "journal_short": "PolGeo",
-      "articles": [
-        {
-          "title": "Unstable assemblages of uranium: locating power in nuclear fuel supply chains",
-          "authors": "Teva Meyer",
-          "url": "https://doi.org/10.1016/j.polgeo.2026.103704",
-          "doi": "https://doi.org/10.1016/j.polgeo.2026.103704",
-          "filter": 0,
-          "created": "2026-12-4"
+          "created": "2026-12-11"
         }
       ],
       "articles_hidden": []
@@ -181,15 +184,6 @@
       "journal_full": "Political Science Research and Methods",
       "journal_short": "PSRM",
       "articles": [
-        {
-          "title": "Which way(s) does it flow? Reassessing solidarity’s influence on policy support with panel data on 3,402 Asian, Black, Latino, and Multiracial adults in the U.S.",
-          "authors": "Rodolfo Solís, Efrén Pérez, Seth K. Goldman, Yuen J. Huo, Tatishe Nteta, Linda R. Tropp",
-          "abstract": "Growing experimental evidence indicates that solidarity between people of color (PoC) is significantly associated with downstream support for policies implicating Black ( affirmative action ), Latino ( undocumented immigration ), and Asian ( high-skilled immigration ) people. Yet doubts remain about this mechanism’s reliability due to overreliance on one-shot, cross-sectional experiments. We address this by leveraging a three-wave panel of U.S. Asian, Black, Latino, and Multiracial adults (2023–2024). We estimate within-person changes in solidarity’s downstream effects on policy support through random intercept cross-lagged panel models, which appraise these relations independently of confounding threats from stable between-person factors and time-invariant forces. We find that within-person changes in PoC solidarity increase downstream support for affirmative action and undocumented immigration, but not high-skilled immigration. We find no evidence that policy support drives PoC solidarity in return. We further establish that all three relations between solidarity and policy support are robust to omitting study participants directly implicated by a policy domain (e.g., Black adults and affirmative action). Post-hoc analyses suggest that the unexpected null pattern concerning support for high-skilled immigration is partly affected by weaker news coverage of this issue across our panel. We discuss our results’ implications for theory-building on inter-minority coalitions in U.S. mass politics.",
-          "url": "https://doi.org/10.1017/psrm.2026.10160",
-          "doi": "https://doi.org/10.1017/psrm.2026.10160",
-          "filter": 0,
-          "created": "2026-12-4"
-        },
         {
           "title": "Bridging the age gap: the impact of age-specific priming on political interest",
           "authors": "Raül Tormos, Carol Galais, Joel Ardiaca",
@@ -227,24 +221,6 @@
           "created": "2026-12-10"
         },
         {
-          "title": "Taking the median voter seriously: experimental and observational evaluation of the extremity penalty in U.S. congressional elections",
-          "authors": "Carlos Algara, Byengseon Bae, Isaac Hale",
-          "abstract": "Do moderate candidates receive more electoral support than ideological extremists in U.S. House elections? Existing research overlooks where the potentially pivotal median voter sits. Conjoint experiments simulating general and same-party elections show that voters consistently penalize candidates further from their ideological preferences. We place candidates in the same ideological space as district voters in House elections from 2008 to 2022. Using both between- and within-candidate designs, we find candidates closer to the median voter garner greater support. However, it is unclear whether this penalty is large enough to change who wins most races. While voters favor congruence, the partisan lean of most districts insulates relatively extreme candidates, keeping them electorally viable despite reduced support.",
-          "url": "https://doi.org/10.1017/psrm.2026.10156",
-          "doi": "https://doi.org/10.1017/psrm.2026.10156",
-          "filter": 0,
-          "created": "2026-12-4"
-        },
-        {
-          "title": "The electoral costs of coercive policies: evidence from the war on drugs in Colombia",
-          "authors": "Juan David Gelvez",
-          "abstract": "Governments frequently rely on coercive strategies to combat illicit drug production, generating social and economic disruptions. How do these interventions influence electoral preferences? This paper examines Colombia’s aerial eradication program, one of the War on Drugs’ most extensive supply-side strategies. Using presidential and mayoral election data and difference-in-differences designs, I show that exposure to eradication reduces vote shares for candidates who support the policy. Electoral backlash intensifies over time in presidential elections but is absent in mayoral contests, highlighting how voters attribute responsibility for coercive interventions across levels of government. The findings contribute to research on electoral accountability, responsibility attribution, and the political consequences of coercive state policies in rural settings and the Global South.",
-          "url": "https://doi.org/10.1017/psrm.2026.10155",
-          "doi": "https://doi.org/10.1017/psrm.2026.10155",
-          "filter": 0,
-          "created": "2026-12-4"
-        },
-        {
           "title": "Party cues and ballot order effects: evidence from Ohio statewide elections 2012–2024",
           "authors": "Marc Meredith, Lucas Zhu",
           "abstract": "To better understand why candidates receive a higher vote share when they are listed first on the ballot, especially in primary and nonpartisan elections, we study how ballot orderings affect vote choice in Ohio’s 63 statewide primary and general elections held between 2012 and 2024. Because Ohio rotates ballot orderings over precincts, we can precisely estimate the excess votes received by the first-listed candidate by election. We are particularly interested in the state supreme court elections because the partisanship of judicial candidates only appeared on Ohio ballots starting in 2022, even though candidates were selected in partisan primaries throughout the study period. We observe about an 85% decline in excess votes for the first-listed candidate after party cues were added to ballots, consistent with the idea that much of the excess support for the first-listed candidate is caused by voters choosing that candidate when they lack knowledge of their preferences over candidates.",
@@ -277,6 +253,39 @@
           "doi": "https://doi.org/10.1017/s1049096526102650",
           "filter": 0,
           "created": "2026-12-9"
+        }
+      ],
+      "articles_hidden": []
+    },
+    {
+      "journal_full": "Public Choice",
+      "journal_short": "PubChoice",
+      "articles": [
+        {
+          "title": "Inequality, redistribution, and populism",
+          "authors": "Michal Brzezinski",
+          "url": "https://doi.org/10.1007/s11127-026-01510-6",
+          "doi": "https://doi.org/10.1007/s11127-026-01510-6",
+          "filter": 0,
+          "created": "2026-12-11"
+        },
+        {
+          "title": "Party unity and political corruption: modeling the effect of party discipline on bribery in the legislature",
+          "authors": "Giovanna Rodriguez-Garcia",
+          "abstract": "Efforts to reduce political corruption often rely on institutional reforms that promote collective accountability by strengthening party unity. Advocates argue that cohesive, programmatic parties enhance representation and reduce corruption by discouraging individualistic and clientelist behavior. Yet, the relationship between party unity and corruption remains undertheorized. This paper develops a formal model of legislative bargaining to examine how different accountability structures—individual versus collective—shape corrupt incentives. Extending the Baron and Ferejohn framework, the model compares scenarios of no discipline, full commitment to party unity, and partial commitment. Results show that party unity deters bribery only when accompanied by significant internal penalties for corruption. In systems with weak voter monitoring, intra-party enforcement proves more effective than electoral sanctions. These findings challenge the assumption that collective accountability alone curbs corruption and highlight the importance of credible enforcement mechanisms within parties for discipline to function as a meaningful constraint.",
+          "url": "https://doi.org/10.1007/s11127-026-01498-z",
+          "doi": "https://doi.org/10.1007/s11127-026-01498-z",
+          "filter": 0,
+          "created": "2026-12-11"
+        },
+        {
+          "title": "The dark side of proportional representation in Greece: the “Samson” option",
+          "authors": "Stathis N. Kalyvas, Lamprini Rori",
+          "abstract": "Proportional representation is defended on grounds of fairness and inclusiveness; but it also has a dark side, explored here through the Greek case. Greece has alternated between reinforced PR, which awards the leading party a majoritarian correction, and simple PR, which awards none. This contrast points to two pathologies. The first is a set of governability costs: bargaining failure, cabinet fragility and repeat elections. The second is endogenous manipulation, whereby an unpopular incumbent anticipating defeat sets electoral rules with the evident purpose of undermining its likely successor. We introduce the “Samson” option: a self-destructive move that denies an opponent a governing majority at the cost of systemic functionality. Using the complete record of Greek electoral legislation under the Third Republic (1974–2026), we compare cabinet life and time to the next election. Four simple-PR elections produced no single-party majority, a mean cabinet life of 389 days and a mean inter-election interval of 403 days; in contrast, sixteen reinforced-PR elections produced twelve majorities, with means of 1,063 and 1,076 days respectively across fifteen completed observations. Yet simple-PR winners polled a higher mean vote share, 44.5 against 40.9 per cent. The electoral sequence of 1989–1990, when an outgoing socialist government replaced reinforced with simple PR, constitutes a paradigmatic instance: three elections in ten months, two non-standard governments, and a one-seat majority secured by a single defection. Prefigured in the inter-war period, the Greek case offers a striking lens through which to assess the downsides of proportionality without a majoritarian correction under polarized competition.",
+          "url": "https://doi.org/10.1007/s11127-026-01507-1",
+          "doi": "https://doi.org/10.1007/s11127-026-01507-1",
+          "filter": 0,
+          "created": "2026-12-11"
         }
       ],
       "articles_hidden": []
