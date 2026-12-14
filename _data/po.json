@@ -1,5 +1,5 @@
 {
-  "update": "2026-12-13",
+  "update": "2026-12-14",
   "content": [
     {
       "journal_full": "Journal of Elections, Public Opinion and Parties",
@@ -51,6 +51,22 @@
           "doi": "https://doi.org/10.1080/21565503.2026.2771618",
           "filter": 0,
           "created": "2026-12-11"
+        }
+      ],
+      "articles_hidden": []
+    },
+    {
+      "journal_full": "Social Science Computer Review",
+      "journal_short": "SSCR",
+      "articles": [
+        {
+          "title": "Evaluating Large Language Models as Synthetic Respondents: The Illusion of Structural Perfection in Scale Development",
+          "authors": "Gül Güler, Abdullah Faruk Kılıç",
+          "abstract": "The rapid integration of Generative AI into social sciences has raised growing interest in using Large Language Model (LLM) respondents as a cost-effective source of preliminary data in scale development. However, the extent to which these models can replicate the latent structural organization of item covariance, rather than merely appear to, remains a critical gap. This study evaluates the psychometric fidelity of three reasoning models (DeepSeek-R1, GPT-5.2, and Gemini 3), each generating synthetic samples of 400 respondents, against human reference data (n = 1172 for the WEMWBS; n = 361 for the SCHES). Adopting an ecological user-centric framework, we compared zero-shot and few-shot (n = 25) prompting paradigms across the Warwick-Edinburgh Mental Well-being Scale and the Student Commitment to Higher Education Scale. Results revealed a trade-off between structural stability and distributional realism. In the zero-shot condition, models frequently exhibited generative failure characterized by singular matrices. While few-shot prompting enabled high-fidelity structural replication (RMSD ≤ 0.104; CFI up to .996), the high-fidelity datasets nevertheless exhibited a pattern of distributional regularization, which we term Gaussian bias, a compression of distributional irregularities (skewness, residual item dependencies, and idiosyncratic noise) rather than of item-level dispersion, manifested through hyper-consistent response patterns that filtered out the natural irregularity of human data. We contend that high structural fidelity indicates semantic coherence rather than construct validity. Consequently, we propose that synthetic data may be used cautiously as a preliminary semantic stress-test for identifying potential item redundancy or ambiguity, while researchers must remain vigilant that these artificially strong psychometric properties can provide false reassurance rather than genuine evidence of construct validity or a substitute for human validation.",
+          "url": "https://doi.org/10.1177/08944393261501872",
+          "doi": "https://doi.org/10.1177/08944393261501872",
+          "filter": 0,
+          "created": "2026-12-14"
         }
       ],
       "articles_hidden": []
