@@ -1,18 +1,10 @@
 {
-  "update": "2026-12-14",
+  "update": "2026-12-15",
   "content": [
     {
       "journal_full": "Behavior Research Methods",
       "journal_short": "BRM",
       "articles": [
-        {
-          "title": "Using online panels to collect self-reported and device-based sleep duration data: Examining sources of variation in a data donation study",
-          "authors": "Stefan A. Lipman, Andrea Pogliano, Dorien Beeres, Lili L. Kókai, Georg Granic, Joost Oude Groeniger, Kirsten Rohde, Hans van Kippersluis",
-          "url": "https://doi.org/10.3758/s13428-026-03239-y",
-          "doi": "https://doi.org/10.3758/s13428-026-03239-y",
-          "filter": 0,
-          "created": "2026-12-7"
-        },
         {
           "title": "Necessary condition analysis with psychological data: A psychometric critique",
           "authors": "Tommaso Feraco, Enrico Toffalini",
@@ -22,22 +14,12 @@
           "created": "2026-12-8"
         },
         {
-          "title": "Identifying themes in open-ended survey responses using BERTopic: A tutorial for behavioral, social, and educational researchers",
-          "authors": "Can Ash Wang, Yuxiao Zhang, Yukiko Maeda",
-          "abstract": "Open-ended (OE) survey responses can provide rich, nuanced insights into the respondents’ experiences, yet their analysis presents challenges due to high variability, unstructured formats, and the labor intensity of manual sorting. Recent advances in natural language processing offer scalable alternatives, but practical guidance for applying these methods in behavioral research remains limited. This tutorial introduces BERTopic, a transformer-based topic modeling approach, as an assistive, human-in-the-loop method for analyzing OE survey data. We provide a step-by-step workflow, including text embedding, dimensionality reduction, clustering, and topic representation, with an emphasis on transparency, interpretability, and reproducibility. Using responses from the 2024 Student Experience in the Research University (SERU) survey, we demonstrate how BERTopic can be implemented to identify thematic structure in highly varied textual data. We discuss model selection and perform parameter tuning, using both quantitative evaluation metrics and qualitative manual review, to optimize the model. Our illustrative example highlights that BERTopic effectively groups responses based on semantic similarity rather than surface-level textual overlap, enabling the detection of themes across varied expressions. However, results also underscore the importance of human judgment in validating and interpreting outputs, as topic models cannot yet fully capture contextual nuance or intent. We conclude that BERTopic is a valuable tool for exploratory analysis of large-scale OE data when integrated with systematic human oversight, offering a balanced approach that provides both scalability and accuracy.",
-          "url": "https://doi.org/10.3758/s13428-026-03258-9",
-          "doi": "https://doi.org/10.3758/s13428-026-03258-9",
+          "title": "The popBAT: A new beat alignment task to assess beat perception abilities in children",
+          "authors": "Francesca Cantoni, Zoé Mandernach, Erika Godde, Anna Fiveash, Barbara Tillmann",
+          "url": "https://doi.org/10.3758/s13428-026-03261-0",
+          "doi": "https://doi.org/10.3758/s13428-026-03261-0",
           "filter": 0,
-          "created": "2026-12-7"
-        },
-        {
-          "title": "Parallax error in commercial wearable eye trackers: Effects of viewing distance on gaze accuracy",
-          "authors": "Diederick C. Niehorster, Alberto Pettenella, Giulio Marano, Marco Carminati, Luca Merigo, Marcus Nyström",
-          "abstract": "Wearable eye trackers are often used in settings where participants view objects at varying distances. Wearable eye tracker designs where the scene camera is not coaxial with the eyes may exhibit parallax error: systematic gaze shifts when viewing and calibration distances differ. While this issue has been discussed theoretically, investigations of parallax error in commercial eye trackers for representative viewing distances are largely lacking. We examined six wearable eye trackers in two tasks: 1) walking while maintaining fixation of a central point (distance range 10 cm–6 m) and 2) fixating targets at two distances (2 m and 30 cm) and different viewing directions at 8 $$^\\circ $$ ∘ eccentricity. All examined eye trackers exhibited viewing-distance-dependent gaze shifts, particularly for near targets ( $$\\ge 10^\\circ $$ ≥ 10 ∘ error at $$&lt;30\\text {cm}$$ &lt; 30 cm ). Errors were largely independent of viewing direction. These findings show that viewing-distance-dependent gaze shifts, possibly due to parallax error, significantly affect gaze-signal accuracy in modern wearable eye trackers. Both researchers using wearable eye tracking and eye tracker developers should address this problem when designing studies or eye trackers.",
-          "url": "https://doi.org/10.3758/s13428-026-03215-6",
-          "doi": "https://doi.org/10.3758/s13428-026-03215-6",
-          "filter": 0,
-          "created": "2026-12-7"
+          "created": "2026-12-14"
         },
         {
           "title": "Praasper: VAD-enhanced automatic speech annotation for psycholinguistic research",
@@ -61,14 +43,6 @@
           "doi": "https://doi.org/10.1016/j.chb.2026.109273",
           "filter": 0,
           "created": "2026-12-9"
-        },
-        {
-          "title": "Ghost in the machine: Biased AI output about stigmatized groups erodes trust in AI systems",
-          "authors": "Wyeth Rossi, Alex Borgella",
-          "url": "https://doi.org/10.1016/j.chb.2026.109284",
-          "doi": "https://doi.org/10.1016/j.chb.2026.109284",
-          "filter": 0,
-          "created": "2026-12-7"
         },
         {
           "title": "Bystander intervention in fake news and cyberhate among adolescents: A network approach",
@@ -119,14 +93,6 @@
           "created": "2026-12-9"
         },
         {
-          "title": "Using virtual reality to improve eyewitness memory in young and older adults",
-          "authors": "Stella M. Ilg, Jürgen M. Kaufmann, Stefan R. Schweinberger",
-          "url": "https://doi.org/10.1016/j.chb.2026.109279",
-          "doi": "https://doi.org/10.1016/j.chb.2026.109279",
-          "filter": 0,
-          "created": "2026-12-7"
-        },
-        {
           "title": "RoleQuorum VR: A role-based system for collaborative decision-making in simulated lunar rover missions",
           "authors": "Armin Mostafavi, Tong Bill Xu, Wenqian Niu, Josh Qualtieri, Ty Clark, Daniel L. Herman, Saleh Kalantari",
           "url": "https://doi.org/10.1016/j.chb.2026.109297",
@@ -142,13 +108,40 @@
       "journal_short": "GPIR",
       "articles": [
         {
-          "title": "Democrats and Republicans Hold Similarly Gendered Mental Images of Ideal Politicians",
-          "authors": "Wilson N. Merrell, Lei Fan, Claire Gothreau, Lasse Laustsen",
-          "abstract": "Women remain politically underrepresented across the globe. This underrepresentation varies by party orientation (more pronounced among right-wing parties) and mirrors individuals’ explicit preferences (conservatives express lower support for women candidates). Here, we test whether these explicit preferences align with more internal social cognitive processes: how people visualize the gender of ideal political leaders in the mind’s eye. Focusing on Democrats and Republicans in the United States, we used a preregistered, data-driven reverse correlation paradigm—a visual imaging technique in which participant’s face selections are aggregated to approximate what they see in their mind’s eye—to approximate visual mental representations of ideal political leaders. On explicit measures ( N = 404), Democrats reported stronger preferences for women politicians than Republicans. However, the two groups generated mental images that were, on average, categorized as similarly gender neutral by independent raters ( N = 392). These findings suggest that, while partisans diverge in their explicit gendered preferences, they converge in how they mentally represent the gender of ideal political leaders.",
-          "url": "https://doi.org/10.1177/13684302261506292",
-          "doi": "https://doi.org/10.1177/13684302261506292",
+          "title": "Children’s and Parents’ Intergroup Contact with and Stereotypes about People with Disabilities",
+          "authors": "Laura Elenbaas, Kelly Lynn Mulvey",
+          "abstract": "Drawing on intergroup contact theory and the stereotype content model, this study investigated relations between 299 US children aged eight to 12 years and their parents’ contact with and stereotypes about people with disabilities. Overall, the more direct contact (e.g., classmates, coworkers) and indirect contact (e.g., online, books) parents had, the more direct and indirect contact their children had (βs = .48 and .18). Likewise, the more parents thought that people with disabilities were warm, cold, competent, or incompetent (e.g., friendly, rude, smart, or confused), the more their children thought the same (βs = .18, .23, .20, and .46). Finally, for both parents and children, more frequent direct contact and more positive indirect contact were generally associated with more positive and less negative stereotypes. In a society where over 10% of children have a disability, this evidence is a helpful first step to understanding how parents may shape their children’s social experiences with and attitudes about this social group.",
+          "url": "https://doi.org/10.1177/13684302261509532",
+          "doi": "https://doi.org/10.1177/13684302261509532",
           "filter": 0,
-          "created": "2026-12-7"
+          "created": "2026-12-14"
+        },
+        {
+          "title": "Does Christian = Black or White? Investigating the Implicit Associations Between Race and Religion in the USA",
+          "authors": "Brandon E. Kinsler, Michael H. Pasek, Ryan F. Lei",
+          "abstract": "Christian nationalism is often bundled with race, but whether this association holds across multiple operationalizations is relatively unknown. Across five studies ( N = 2,134), we examine associations between Christianity and race using both implicit and explicit measures. We unexpectedly found that people implicitly associate Christianity with Blackness (vs. Whiteness) on both implicit and explicit measures, and that the implicit association between Christianity and Blackness is consistently negatively correlated with Christian nationalism, particularly among White participants. Flipping the directionality of implicit measurement by making Christian a focal category, participants had stronger White–Christian (vs. Black–Christian) associations, which were also correlated with Christian nationalism. We examine a number of potential predictors and mechanisms underlying the race–religion associations. Implications for theory and measurement are discussed.",
+          "url": "https://doi.org/10.1177/13684302261506294",
+          "doi": "https://doi.org/10.1177/13684302261506294",
+          "filter": 0,
+          "created": "2026-12-14"
+        },
+        {
+          "title": "A Novel Trait-Theory Approach to the Study of Intergroup Metaperceptions",
+          "authors": "Nitzan Attias, Meital Balmas, Eran Halperin",
+          "abstract": "Intergroup metaperceptions (IMP) play a crucial role in affective polarization by shaping how individuals believe political outgroups perceive them. While prior research shows that negative IMP can fuel intergroup hostility, the specific IMP trait-based contents that matter most to different partisans remain unknown. We address this gap by employing a trait-theory approach, utilizing the Big Two framework to examine assertiveness, competence, morality, and warmth in IMP. Three studies explored how Republicans and Democrats perceive outgroup views about them and how these perceptions relate to affective polarization. The main analysis revealed that Republicans’ belief of being perceived as unassertive was the strongest predictor of affective polarization measures across all studies. For Democrats, the belief of being perceived as incompetent was the strongest predictor of polarization in two out of three studies. Findings underscore the need for tailored interventions addressing each group’s specific sensitivities.",
+          "url": "https://doi.org/10.1177/13684302261509533",
+          "doi": "https://doi.org/10.1177/13684302261509533",
+          "filter": 0,
+          "created": "2026-12-14"
+        },
+        {
+          "title": "Leading Away from Conspiracy: Exploring the Relationship between Identity Leadership and Conspiracy Beliefs",
+          "authors": "Svenja B. Frenzel, Schahryar Kananian, S. Alexander Haslam, Nina M. Junker, Karen M. Douglas, Jan A. Häusser, Andreas Mojzisch, Rolf van Dick",
+          "abstract": "Conspiracy theories offer alternative explanations for socio-political events and can be attractive when a person’s existential (i.e., to feel safe and in control) or social needs (i.e., to be part of meaningful social groups) are unmet. We argue that politicians who practice identity leadership can mitigate conspiracy beliefs by fulfilling these needs. We hypothesize that leaders address existential needs by promoting external political efficacy (i.e., perceived government responsiveness) and social needs by fostering shared social identification. A two-wave correlational study ( N Study1 = 1,635) and two experiments ( N Study2 = 190; N Study3 = 264) in which we manipulated identity leadership tested these hypotheses. Study 1 revealed a negative association between identity leadership and conspiracy beliefs mediated by external political efficacy. Studies 2 and 3 replicated these results, and the latter indicated a causal link between identity leadership and leader-related conspiracy beliefs. This research provides insights into how, should they want to, leaders might combat conspiracy beliefs.",
+          "url": "https://doi.org/10.1177/13684302261508433",
+          "doi": "https://doi.org/10.1177/13684302261508433",
+          "filter": 0,
+          "created": "2026-12-14"
         }
       ],
       "articles_hidden": []
@@ -189,6 +182,22 @@
           "created": "2026-12-10"
         },
         {
+          "title": "Reciprocal effects between loneliness and self-esteem across time.",
+          "authors": "Yixin Tang, Debora Brickau, Ulrich Orth, Maike Luhmann",
+          "url": "https://doi.org/10.1037/pspp0000628",
+          "doi": "https://doi.org/10.1037/pspp0000628",
+          "filter": 0,
+          "created": "2026-12-14"
+        },
+        {
+          "title": "Selfish sharing: The effect of social comparison on sharing behavior.",
+          "authors": "Ayalla A. Ruvio, Nicholas A. Hays, Naomi Mandel, Jaimie Arona Krems",
+          "url": "https://doi.org/10.1037/pspi0000542",
+          "doi": "https://doi.org/10.1037/pspi0000542",
+          "filter": 0,
+          "created": "2026-12-14"
+        },
+        {
           "title": "Age-graded and retirement-related interest development in later adulthood.",
           "authors": "Lena Roemer, Ted Schwaba, Christopher D. Nye",
           "url": "https://doi.org/10.1037/pspp0000624",
@@ -226,6 +235,14 @@
           "doi": "https://doi.org/10.1080/00273171.2026.2777072",
           "filter": 0,
           "created": "2026-12-14"
+        },
+        {
+          "title": "Extended Evidence Accumulation Models for Real-World Decision Making: Modeling Individuals’ Sequential Media Choices",
+          "authors": "Rinseo Park, Ian Kim, Nilam Ram",
+          "url": "https://doi.org/10.1080/00273171.2026.2777073",
+          "doi": "https://doi.org/10.1080/00273171.2026.2777073",
+          "filter": 0,
+          "created": "2026-12-15"
         }
       ],
       "articles_hidden": []
@@ -240,6 +257,30 @@
           "abstract": "This research develops a new type of personalized matching in persuasion, identifies the process underlying the effect, and demonstrates its consequences. Across three studies, individual differences in holistic thinking were matched with message sidedness (one-sided vs. two-sided). Study 1 showed that personalized matching influenced attitudes by affecting message elaboration, indexed by the attitudinal impact of strong versus weak arguments. Attitudes in matched (vs. mismatched) conditions were more affected by argument quality, indicating that elaboration was the mechanism underlying the matching effect. These differences were consequential because attitudes formed under higher elaboration more strongly guided behavioral intentions. Study 2 demonstrated that simply framing a one-sided message as two-sided, while holding content constant, was sufficient to produce the matching effect. Study 3 (pre-registered) confirmed that individuals higher in holistic thinking were more persuaded by two- than one-sided messages. Together, this research contributes to understanding how to facilitate persuasion through personalized messaging.",
           "url": "https://doi.org/10.1177/01461672261510426",
           "doi": "https://doi.org/10.1177/01461672261510426",
+          "filter": 0,
+          "created": "2026-12-14"
+        },
+        {
+          "title": "De-Gendering in Impressions of Autistic Men and Women: Implications for Mechanistic Dehumanization and Infantilization",
+          "authors": "Matthew Elderkin, Andrew R. Todd",
+          "abstract": "Limited research on impressions of autistic adults has largely focused on autistic men, leaving questions about how autism intersects with other identities (e.g., gender) in shaping group impressions. Four experiments ( N total = 2,025 participants) tested competing hypotheses about how impressions of autistic men and women differ from those of neurotypical men and women. Results generally favored a de-gendering account over a masculinization account: Autistic men and women were viewed as less masculine and less feminine, respectively, than their nonautistic counterparts. Furthermore, this de-gendering helped explain autistic adults’ being construed as machine-like (i.e., mechanistic dehumanization) and childlike (i.e., infantilization) in measurement-of-mediation and experimental-causal-chain designs. These dehumanizing and infantilizing impressions were not fully reducible to general negativity toward autistic adults, nor were they applied to another neurodivergent group: men and women with attention-deficit hyperactivity disorder. We discuss implications for autistic adults’ treatment in various settings.",
+          "url": "https://doi.org/10.1177/01461672261508538",
+          "doi": "https://doi.org/10.1177/01461672261508538",
+          "filter": 0,
+          "created": "2026-12-14"
+        }
+      ],
+      "articles_hidden": []
+    },
+    {
+      "journal_full": "Psychological Bulletin",
+      "journal_short": "PsychBull",
+      "articles": [
+        {
+          "title": "Cattell–Horn–Carroll-based perspectives on the Flynn effect: A meta-analysis on generational IQ test score changes (1909–2024).",
+          "authors": "Sandra Oberleiter, Jonathan Fries, Johanna Heller, Fabian Alexander Bodensteiner, Benedikt Steininger, Eleni Petkari, Martin Voracek, William Revelle, Jakob Pietschnig",
+          "url": "https://doi.org/10.1037/bul0000541",
+          "doi": "https://doi.org/10.1037/bul0000541",
           "filter": 0,
           "created": "2026-12-14"
         }
@@ -299,15 +340,6 @@
           "created": "2026-12-9"
         },
         {
-          "title": "Does Playing Music Predict Young Adults’ Political Attitudes? Findings From the Socio-Economic Panel Study (2001–2021)",
-          "authors": "Gunter Kreutz, Naomi Ziv, Michael Feldhaus",
-          "abstract": "Leisure activities, such as playing music, music listening, or playing sports, can enrich the lives and influence the development of young people. They have both personal and societal value and might, therefore, interact with political socialization. Thus, there is a need to explore the associations between leisure and political attitudes in the transition from adolescence to adulthood. We used a longitudinal data set as supplied by the German Socio-Economic Panel Study. We applied linear regression models in which the extent of leisure engagement in playing music , music listening , and playing sports predicted leftist versus rightist political attitudes of the same individuals as measured once after they reached the age of 18 years. We observed differential patterns of associations across analyses. The most consistent finding was that playing music indicated significantly higher leftist and lower rightist political attitudes after controlling for potential confounders, including parental political attitude. These results suggest a significant association between playing music in adolescence and political attitude of the same individuals as young adults. This finding underscores the need to further explore adolescent behaviors and activities in the formation of political attitudes as they enter adulthood.",
-          "url": "https://doi.org/10.1177/03057356261504273",
-          "doi": "https://doi.org/10.1177/03057356261504273",
-          "filter": 0,
-          "created": "2026-12-7"
-        },
-        {
           "title": "Not All Listeners Are Alike: Self-Criticism Moderates the Effect of Music on Group-Based Guilt",
           "authors": "Shiyao Huang, Zhiai Li, Xinyong Zhang",
           "abstract": "Group-based guilt is a morally relevant emotion experienced when individuals identify with a group that has committed wrongdoing. This emotion can burden individuals and weaken group cohesion. To explore emotion regulation strategies at the group level, the current research examined whether music can modulate group-based guilt and how this effect varies by self-criticism. Study 1 used an online survey to assess the impact of happy and sad music on guilt but found no significant differences. Study 2 employed a controlled experimental design and revealed that self-criticism moderated the emotional effects of music: sad music intensified guilt among highly self-critical individuals, whereas happy music reduced guilt only among those low in self-criticism. These findings suggest that music’s emotional valence interacts with personality traits in shaping responses to group-based guilt. The study highlights music’s potential as a psychological tool for group-level emotion regulation and underscores the importance of individual differences in designing effective interventions.",
@@ -330,6 +362,14 @@
           "doi": "https://doi.org/10.1037/ppm0000711",
           "filter": 0,
           "created": "2026-12-10"
+        },
+        {
+          "title": "From self to peers: A latent class approach to adolescents’ own, friends’, and peers’ subjective social media experiences and well-being.",
+          "authors": "Chelly Maes, Jennifer Traver, Sophia Choukas-Bradley, Brian Galla, Anne J. Maheux",
+          "url": "https://doi.org/10.1037/ppm0000716",
+          "doi": "https://doi.org/10.1037/ppm0000716",
+          "filter": 0,
+          "created": "2026-12-14"
         },
         {
           "title": "Social media as a context for daily well-being: Hassles and uplifts beyond offline experiences.",
